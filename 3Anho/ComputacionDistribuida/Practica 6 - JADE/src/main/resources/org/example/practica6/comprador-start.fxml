@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="166.0" prefWidth="390.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.example.practica6.CompradorController">
+   <children>
+      <Label layoutX="22.0" layoutY="21.0" prefHeight="56.0" prefWidth="162.0" text="SubastApp" AnchorPane.leftAnchor="22.0" AnchorPane.topAnchor="21.0">
+         <font>
+            <Font size="30.0" />
+         </font>
+      </Label>
+      <Label fx:id="warningText" layoutX="20.0" layoutY="68.0" prefHeight="18.0" prefWidth="170.0" textFill="RED" AnchorPane.leftAnchor="20.0" AnchorPane.topAnchor="68.0" />
+      <Label layoutX="25.0" layoutY="157.0" text="Libro" AnchorPane.bottomAnchor="57.0" AnchorPane.leftAnchor="25.0" />
+      <TextField fx:id="libroField" layoutX="24.0" layoutY="180.0" AnchorPane.bottomAnchor="26.0" AnchorPane.leftAnchor="24.0" />
+      <Label layoutX="205.0" layoutY="157.0" text="Precio Maximo" AnchorPane.bottomAnchor="57.0" AnchorPane.leftAnchor="205.0" />
+      <TextField fx:id="precioField" layoutX="205.0" layoutY="180.0" AnchorPane.bottomAnchor="26.0" AnchorPane.leftAnchor="205.0" />
+      <Button layoutX="226.0" layoutY="36.0" mnemonicParsing="false" onAction="#crearAgente" prefHeight="26.0" prefWidth="140.0" text="Lanzar Comprador" AnchorPane.rightAnchor="24.0" AnchorPane.topAnchor="36.0" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--Created with JFLAP 6.4.--><structure>
+	<type>grammar</type>
+	<!--The list of productions.-->
+	<production>
+		<left>S</left>
+		<right>XY</right>
+	</production>
+	<production>
+		<left>X</left>
+		<right>aXb</right>
+	</production>
+	<production>
+		<left>X</left>
+		<right/>
+	</production>
+	<production>
+		<left>Y</left>
+		<right>bYa</right>
+	</production>
+	<production>
+		<left>Y</left>
+		<right/>
+	</production>
+</structure>

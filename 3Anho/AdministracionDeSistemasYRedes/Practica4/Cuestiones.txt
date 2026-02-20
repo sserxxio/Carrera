@@ -1,0 +1,171 @@
+Sergio Souto Mourelle
+Practica 4
+
+=============================================================
+Apartado 4.1
+
+1. Busca con APT el paquete que contiene al comando killall e instala este
+paquete y también strace, at, dump y bsdmainutils.
+
+    apt-cache search killall
+	apt-get install psmisc strace at dump bsdmainutils
+
+2. Determina el número de núcleos lógicos (incluyendo el hyperthreading) que
+tiene nuestro procesador leyendo el archivo /proc/cpuinfo o ejecutando
+los comandos nproc o lscpu.
+
+    Mi ordenador tiene 4 núcleos lógicos, siendo 2 núcleos por socket con 2 hilos por núcleo.
+
+3. Ejecuta el programa test1 en background (si es necesario ponle permiso de
+ejecución, chmod +x test*) y examina su ejecución con el comando top.
+Pulsa f y selecciona para visualizar el núcleo en el que se están ejecutando
+los procesos y el número de hilos que tienen los procesos. ¿Cuántos procesos
+e hilos crea el programa test1? ¿En qué núcleo se ejecutan?
+
+    Comandos utilizados:
+    ./test1 &
+    top
+    (presionamos f y seleccionamos nTH y P)
+    killall test1
+
+    Se crean 2 procesos, cada uno con 3 hilos. En mi caso, uno se ejecuta en el
+    núcleo 0 y el otro en el núcleo 2.
+
+4. ¿test1 es un programa de uso intensivo de CPU o de memoria? Justifícalo
+explicando los valores de los campos que muestra top para ese proceso.
+
+    En mi caso, el campo %CPU muestra un 198,3% y 196,7% de uso de CPU para ambos procesos, y los dos usan
+    un 0,0% de memoria, mostrado en %MEM, por lo cual son programas intensivos de CPU pero casi nada de memoria.
+
+5. Utiliza el comando kill con la señal de parada, para poner en pausa
+temporalmentea uno de los procesos test1. ¿Qué valores muestra ahora top
+para los distintos procesos test1? Reanuda la ejecución del proceso parado
+con otra señal kill.
+
+    Comandos utilizados:
+    kill -19 [PID de uno de los 2 procesos]
+                                                   CPU     MEM                     nTH P
+    28014 serxio    20   0   17608    572    572 S 191,4   0,0   9:33.75 test1     3 0 
+    28012 serxio    20   0   17608    776    776 T   0,0   0,0   7:47.47 test1     3 0
+
+    kill -18 [PID del mismo proceso]
+                                                   CPU     MEM                     nTH P
+    28014 serxio    20   0   17608    572    572 S 197,0   0,0  12:41.88 test1     3 0
+    28012 serxio    20   0   17608    776    776 S 195,0   0,0   8:32.76 test1     3 0
+
+    Mueve el proceso a la parte mas baja del top, y se ve como deja de usar la cpu totalmente,
+    una vez se reanuda, vuelve a usar la cpu como antes
+
+6. Mata con kill o con killall todos los procesos test1.
+
+    killall test1
+
+7. Como usuario, examina los límites del sistema con ulimit -a. Cambia el
+tiempo máximo de CPU a 5 segundos. Ejecuta en esa terminal test1 en
+primer plano (foreground). ¿Qué ocurre? ¿Por qué?
+NOTA: ulimit solo tiene efecto en el shell actual, por lo que bastará con
+cerrar la terminal para restaurar el sistema.
+
+    Ocurre que el programa se acaba a los pocos segundos, ya que al cambiar
+    el tiempo maximo a 5 segundos, en cuanto se consume, se aborta el proceso.
+
+=============================================================
+Apartado 4.2
+
+1. Tras matar los procesos anteriores, ejecuta una instancia de test1 en
+foreground (primer plano) y utiliza CNTL-Z y bg para pasarlo a background
+(segundo plano). Vuélvelo a pasar a foreground con fg y mátalo con CNTLC.
+Comprueba con top que no ha quedado ninguna instancia en ejecución.
+
+    Comandos utilzados:
+    ./test1
+    (CTRL+Z)
+    bg
+    fg
+    (CTRL+C)
+
+    No queda ninguna instancia de test1 en top.
+
+2. Ejecuta en background una instancia de test1 y otra de test2. Compara
+con top los recursos consumidos por ambos procesos. ¿En qué se diferencia
+test2?
+                                                   CPU     MEM                     nTH P
+    39654 serxio    20   0   17608    776    776 S 163,6   0,0   1:04.08 test1     3 0 
+    39656 serxio    20   0   17608    580    580 S 150,3   0,0   1:04.97 test1     3 0 
+    39673 serxio    20   0 1575552   1,0g   1048 R  77,2   6,5   0:31.54 test2     1 2
+
+    test2 consume menos CPU, pero mas memoria que test1, tambien usa solo 1 hilo en vez de 3.
+    El ultimo nucleo usado por test2 va cambiando, mientras que los de test1 son constantes.
+
+
+3. Mata ambos procesos. Ejecuta de nuevo el proceso test2 con strace -c
+durante un minuto, más o menos. A continuación, detenlo con CTRL-C e
+inspecciona la salida de strace.
+¿Qué syscall tiene un mayor número de llamadas? (la operación de cada
+syscall se puede consultar con el comando man).
+¿Qué significa? ¿Coincide con los datos observados con top?
+
+    El syscall con mayor numero de llamadas es mmap, lo cual significa
+    que el programa ha tratado numerosas veces mapear memoria a un archivo,
+    lo que coincide con el gran uso de memoria que mostraba con top.
+
+4. Ejecuta de nuevo strace sobre test2 sin la opción -c. Considera válidas
+las llamadas aunque den errores al reservar memoria (el programa se ha
+diseñado así para no ralentizar al ordenador).
+Examina las llamadas de reserva de memoria y una vez estabilizada la
+situación determina la memoria en bytes que se está solicitando reservar en
+cada llamada ¿cuántas páginas de memoria se reservan en cada llamada?
+Nota: para conocer el tamaño de la página utiliza getconf PAGESIZE.
+
+    Las lineas que nos dan son estas:
+    mmap(0x7fff0c53afa0, 536870912, PROT_NONE, MAP_FILE, -1, 0) = -1 EBADF (Descriptor de archivo erróneo)
+    de aqui sacamos el numero de butes: 536870912
+
+    Con getconf PAGESIZE conseguimos que el tamaño de pagina son 4096 bytes
+
+    536870912 / 4096 = 131072
+
+=============================================================
+Apartado 4.3
+
+1. Como usuario, ejecuta strace -c ./test3 durante unos 20 segundos.
+Detenlo con CTRL-C y observa la salida de strace. ¿Qué syscall tiene un
+mayor número de llamadas? ¿Qué significa?
+
+    El que tiene un mayor numero de llamadas es write, la cual intenta escribir en un archivo
+
+2. Ejecuta de nuevo test3 sin strace, pero en foreground. Inspecciona el
+directorio de /proc para ese proceso y, en función de la información que
+nos proporcionan los descriptores de fichero en este directorio, averigua los
+ficheros o seudoficheros a los que está accediendo el programa (se necesitará
+ver hacia a dónde apuntan los enlaces simbólicos).
+
+    Haciendo ls -l /proc/[PID]/fd nos sale esto:
+
+    lrwx------ 1 serxio serxio 64 oct 27 15:08 0 -> /dev/pts/0
+    lrwx------ 1 serxio serxio 64 oct 27 15:08 1 -> /dev/pts/0
+    lr-x------ 1 serxio serxio 64 oct 27 15:08 103 -> /snap/code/211/usr/share/code/v8_context_snapshot.bin
+    lrwx------ 1 serxio serxio 64 oct 27 15:08 2 -> /dev/pts/0
+    l-wx------ 1 serxio serxio 64 oct 27 15:08 3 -> /tmp/hola.txt
+    lr-x------ 1 serxio serxio 64 oct 27 15:08 34 -> anon_inode:inotify
+    lrwx------ 1 serxio serxio 64 oct 27 15:08 35 -> 'socket:[27131]'
+    l-wx------ 1 serxio serxio 64 oct 27 15:08 42 -> /home/serxio/.config/Code/logs/20251027T145637/ptyhost.log
+    lrwx------ 1 serxio serxio 64 oct 27 15:08 43 -> 'socket:[27230]'
+
+    Tiene abiertos los pseudo-ficheros /dev/pts/0, que sirven para leer de la terminal
+    (0, STDIN), escribir en ella (1, STDOUT), y para mostrar los errores en al ejecucion
+    del programa (2, STDERR). Tambien tiene abierto el archivo /tmp/hola.txt, donde escribe
+
+    (stdin, FD=0), escribe (stdout, FD=1) y muestra los errores (stderr, FD=2) 
+
+
+3. Intenta detener test3 con CTRL-C. Luego inténtalo con kill -KILL pid.
+¿Qué señales se están enviando en cada caso y por qué este comportamiento?
+(Pista: el código fuente contiene una línea signal(SIGINT,SIG IGN)).
+
+    Cuando se intenta detener con CTRL+C, no ocurre nada, eso es porque la linea
+    signal(SIGINT,SIG IGN) es un manejador que hace que el proceso ignore la señal
+    SIGINT, que es la que manda CTRL+C. Cuando se mata con kill -KILL, se esta
+    mandando la señal SIGKILL, la cual no es ignorada por el programa y logra
+    acabar el proceso. (Aunque se intentara ignorar con signal, SIGKILL
+    no se puede ignorar).

@@ -1,0 +1,5 @@
+Para ejecutar el programa, solo haga ejecute normalmente el .exe, todas las instrucciones necesarias se
+piden en el propio programa. Hará falta introducir una ruta al archivo de texto con la definición
+del autómata.
+
+El programa fue creado con C#.

@@ -1,0 +1,20 @@
+Comprobar quota::
+quota sergio3
+repquota /home
+
+Crear 20 arquivos::
+for i in $(seq 1 20); do touch arquivo$i; done
+
+Crear arquivo 100KB::
+dd if=/dev/zero of=arquivo100KB bs=1024 count=100
+
+dnsdomainname
+
+./recupera.sh
+./grupos.sh
+./crea_usuarios1.sh &> lista.txt
+ls -Rl /home | less
+
+
+
+cambiar a usuario 7K9ijwrl

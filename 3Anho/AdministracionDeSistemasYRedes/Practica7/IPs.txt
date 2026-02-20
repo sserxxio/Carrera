@@ -1,0 +1,25 @@
+ssh -p 4444 usuario virtual@localhost
+su -
+ifconfig -a
+route -n
+cat /proc/sys/net/ipv4/ip_forward
+iptables-save
+dnsdomainname
+cat /etc/resolv.conf
+wget www.usc.es
+
+Cliente1:
+
+ifconfig enp0s3 0
+ifconfig enp0s3
+dhclient enp0s3
+ifconfig enp0s3
+wget www.usc.es
+
+-----------------------------------------
+touch /home/hola.txt
+
+smbclient -U usersamba //servidor/usersamba
+smbclient -U usersamba //servidor/publico
+
+ldapsearch -x -b dc=sergio,dc=souto,dc=mourelle | less

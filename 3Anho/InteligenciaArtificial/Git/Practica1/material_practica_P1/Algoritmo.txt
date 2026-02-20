@@ -1,0 +1,4 @@
+Camino igual a: los que ya pillamos mas el proximo que menos tenga
+Los proximos se calculan como el camino (sin nodos) hasta el nodo + el nodo
+
+

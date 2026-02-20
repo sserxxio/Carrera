@@ -1,0 +1,10 @@
+5.1
+
+1. find pruebas -type d -perm -002
+
+2. find pruebas \( -type f -name "*.txt" -perm 444 -o -type d -name "*.bak" -perm 444 \)
+
+3. find pruebas -type f -name "*.tex" ! -path "*/mal/*" -print
+
+4. find pruebas -type f -mtime +180 -exec cp {} pruebas/antiguos/ \;
+

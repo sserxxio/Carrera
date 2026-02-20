@@ -1,0 +1,5 @@
+/home/serxio/Documentos/3º Grado/TALF/Practica2/Automata/bin/Release/net8.0/win-x64/publish/appsettings.Development.json
+/home/serxio/Documentos/3º Grado/TALF/Practica2/Automata/bin/Release/net8.0/win-x64/publish/appsettings.json
+/home/serxio/Documentos/3º Grado/TALF/Practica2/Automata/bin/Release/net8.0/win-x64/publish/Automata.pdb
+/home/serxio/Documentos/3º Grado/TALF/Practica2/Automata/bin/Release/net8.0/win-x64/publish/aspnetcorev2_inprocess.dll
+/home/serxio/Documentos/3º Grado/TALF/Practica2/Automata/bin/Release/net8.0/win-x64/publish/Automata.exe
