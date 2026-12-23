@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--Created with JFLAP 6.4.--><structure>
+	<type>fa</type>
+	<automaton>
+		<!--The list of states.-->
+		<state id="0" name="-">
+			<x>322.0</x>
+			<y>84.0</y>
+			<label>(A &amp; B) -&gt; ¬ (D v (E -&gt;¬F))</label>
+		</state>
+		<state id="1" name="-">
+			<x>181.0</x>
+			<y>173.0</y>
+			<label>A &amp; B</label>
+		</state>
+		<state id="2" name="-">
+			<x>439.0</x>
+			<y>179.0</y>
+			<label> ¬ (D v (E -&gt;¬F))</label>
+		</state>
+		<state id="3" name="-">
+			<x>77.0</x>
+			<y>591.0</y>
+			<label>A</label>
+		</state>
+		<state id="4" name="-">
+			<x>243.0</x>
+			<y>585.0</y>
+			<label>B</label>
+		</state>
+		<state id="5" name="-">
+			<x>441.0</x>
+			<y>289.0</y>
+			<label>D v (E -&gt;¬F)</label>
+		</state>
+		<state id="6" name="-">
+			<x>343.0</x>
+			<y>591.0</y>
+			<label>D</label>
+		</state>
+		<state id="7" name="-">
+			<x>527.0</x>
+			<y>393.0</y>
+			<label>E -&gt;¬F</label>
+		</state>
+		<state id="8" name="-">
+			<x>453.0</x>
+			<y>589.0</y>
+			<label>E</label>
+		</state>
+		<state id="9" name="-">
+			<x>611.0</x>
+			<y>479.0</y>
+			<label>¬F</label>
+		</state>
+		<state id="10" name="-">
+			<x>611.0</x>
+			<y>597.0</y>
+			<label>F</label>
+		</state>
+		<!--The list of transitions.-->
+		<transition>
+			<from>0</from>
+			<to>1</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>9</from>
+			<to>10</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>5</from>
+			<to>7</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>7</from>
+			<to>9</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>5</from>
+			<to>6</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>7</from>
+			<to>8</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>1</from>
+			<to>3</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>1</from>
+			<to>4</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>0</from>
+			<to>2</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>2</from>
+			<to>5</to>
+			<read>-</read>
+		</transition>
+	</automaton>
+</structure>

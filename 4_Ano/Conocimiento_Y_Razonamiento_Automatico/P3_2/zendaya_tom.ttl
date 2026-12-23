@@ -1,0 +1,13 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://mms.com/persona/tom_holland> a foaf:Person ;
+    foaf:mbox <mailto:spiderman@dailybugle.org> ;
+    foaf:name "Thomas Stanley Holland"^^xsd:string ;
+    foaf:nick "Tom Holland"^^xsd:string .
+
+<http://mms.com/persona/zendaya> a foaf:Person ;
+    foaf:mbox <mailto:mj@gmail.com> ;
+    foaf:name "Zendaya Maree Stoermer Coleman"^^xsd:string ;
+    foaf:nick "Zendaya"@en .
+

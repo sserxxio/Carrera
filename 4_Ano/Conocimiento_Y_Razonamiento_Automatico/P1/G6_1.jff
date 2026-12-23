@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--Created with JFLAP 6.4.--><structure>
+	<type>fa</type>
+	<automaton>
+		<!--The list of states.-->
+		<state id="0" name="-">
+			<x>328.0</x>
+			<y>52.0</y>
+			<label>(P &amp; (Q v R)) v ¬P</label>
+		</state>
+		<state id="1" name="-">
+			<x>216.0</x>
+			<y>126.0</y>
+			<label>P &amp; (Q v R)</label>
+		</state>
+		<state id="2" name="-">
+			<x>434.0</x>
+			<y>130.0</y>
+			<label>¬P</label>
+		</state>
+		<state id="3" name="-">
+			<x>436.0</x>
+			<y>306.0</y>
+			<label>P</label>
+		</state>
+		<state id="4" name="-">
+			<x>112.0</x>
+			<y>306.0</y>
+			<label>P</label>
+		</state>
+		<state id="5" name="-">
+			<x>286.0</x>
+			<y>220.0</y>
+			<label>Q v R</label>
+		</state>
+		<state id="6" name="-">
+			<x>204.0</x>
+			<y>306.0</y>
+			<label>Q</label>
+		</state>
+		<state id="7" name="-">
+			<x>356.0</x>
+			<y>306.0</y>
+			<label>R</label>
+		</state>
+		<!--The list of transitions.-->
+		<transition>
+			<from>1</from>
+			<to>4</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>0</from>
+			<to>1</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>5</from>
+			<to>6</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>5</from>
+			<to>7</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>2</from>
+			<to>3</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>1</from>
+			<to>5</to>
+			<read>-</read>
+		</transition>
+		<transition>
+			<from>0</from>
+			<to>2</to>
+			<read>-</read>
+		</transition>
+	</automaton>
+</structure>

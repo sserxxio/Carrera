@@ -1,0 +1,2652 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dbo="http://dbpedia.org/ontology/"
+   xmlns:dbp="http://dbpedia.org/property/"
+   xmlns:dct="http://purl.org/dc/terms/"
+   xmlns:foaf="http://xmlns.com/foaf/0.1/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:prov="http://www.w3.org/ns/prov#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:schema1="http://schema.org/"
+>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2007_in_British_music_charts">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wham!">
+    <rdf:type rdf:resource="http://www.wikidata.org/entity/Q43229"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Group"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Band"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Agent"/>
+    <rdf:type rdf:resource="http://dbpedia.org/ontology/Organisation"/>
+    <rdf:type rdf:resource="http://schema.org/MusicGroup"/>
+    <rdf:type rdf:resource="http://schema.org/Organization"/>
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#Agent"/>
+    <rdf:type rdf:resource="http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#SocialPerson"/>
+    <rdf:type rdf:resource="http://www.wikidata.org/entity/Q24229398"/>
+    <rdf:type rdf:resource="http://www.wikidata.org/entity/Q215380"/>
+    <owl:differentFrom rdf:resource="http://dbpedia.org/resource/Whaam!"/>
+    <owl:sameAs rdf:resource="http://hr.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://ky.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://azb.dbpedia.org/resource/وام!"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q7990584"/>
+    <owl:sameAs rdf:resource="http://pt.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://it.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://id.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://rdf.freebase.com/ns/m.04sbg7"/>
+    <owl:sameAs rdf:resource="http://hy.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://d-nb.info/gnd/5229660-X"/>
+    <owl:sameAs rdf:resource="http://sk.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://vi.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://sw.cyc.com/concept/Mx4rvZSa-JwpEbGdrcN5Y29ycA"/>
+    <owl:sameAs rdf:resource="http://hu.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://sl.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://es.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://da.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://eo.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://th.dbpedia.org/resource/แวม!"/>
+    <owl:sameAs rdf:resource="http://de.dbpedia.org/resource/WHAM_(Radiosender)"/>
+    <owl:sameAs rdf:resource="http://fi.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="https://global.dbpedia.org/id/Uu5V"/>
+    <owl:sameAs rdf:resource="http://he.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://nl.dbpedia.org/resource/Wham!_(band)"/>
+    <owl:sameAs rdf:resource="http://fo.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q2119211"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q14707660"/>
+    <owl:sameAs rdf:resource="http://cs.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://sv.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://nl.dbpedia.org/resource/Wham!_(tijdschrift)"/>
+    <owl:sameAs rdf:resource="http://musicbrainz.org/artist/d570bb31-b9ca-45a4-a2d9-11b186d9c159"/>
+    <owl:sameAs rdf:resource="http://fa.dbpedia.org/resource/وام!"/>
+    <owl:sameAs rdf:resource="http://zh.dbpedia.org/resource/威猛樂隊"/>
+    <owl:sameAs rdf:resource="http://de.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://d-nb.info/gnd/7675507-1"/>
+    <owl:sameAs rdf:resource="http://bg.dbpedia.org/resource/Уам!"/>
+    <owl:sameAs rdf:resource="http://ro.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://www.wikidata.org/entity/Q744087"/>
+    <owl:sameAs rdf:resource="http://my.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://viaf.org/viaf/155628784"/>
+    <owl:sameAs rdf:resource="http://no.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://is.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://lt.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://yago-knowledge.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://br.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://ko.dbpedia.org/resource/왬!"/>
+    <owl:sameAs rdf:resource="http://fr.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://fr.dbpedia.org/resource/Wham!_(revue)"/>
+    <owl:sameAs rdf:resource="http://ja.dbpedia.org/resource/ワム!"/>
+    <owl:sameAs rdf:resource="http://pl.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://et.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://ru.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://simple.dbpedia.org/resource/Wham!"/>
+    <owl:sameAs rdf:resource="http://ar.dbpedia.org/resource/وام!"/>
+    <owl:sameAs rdf:resource="http://uk.dbpedia.org/resource/Wham!"/>
+    <foaf:name xml:lang="en">Wham!</foaf:name>
+    <rdfs:label xml:lang="fr">Wham!</rdfs:label>
+    <rdfs:label xml:lang="in">Wham!</rdfs:label>
+    <rdfs:label xml:lang="sv">Wham!</rdfs:label>
+    <rdfs:label xml:lang="cs">Wham!</rdfs:label>
+    <rdfs:label xml:lang="pt">Wham!</rdfs:label>
+    <rdfs:label xml:lang="pl">Wham!</rdfs:label>
+    <rdfs:label xml:lang="ar">وام!</rdfs:label>
+    <rdfs:label xml:lang="ru">Wham!</rdfs:label>
+    <rdfs:label xml:lang="en">Wham!</rdfs:label>
+    <rdfs:label xml:lang="de">WHAM (Radiosender)</rdfs:label>
+    <rdfs:label xml:lang="de">Wham!</rdfs:label>
+    <rdfs:label xml:lang="es">Wham!</rdfs:label>
+    <rdfs:label xml:lang="eo">Wham!</rdfs:label>
+    <rdfs:label xml:lang="zh">威猛樂隊</rdfs:label>
+    <rdfs:label xml:lang="uk">Wham!</rdfs:label>
+    <rdfs:label xml:lang="nl">Wham! (tijdschrift)</rdfs:label>
+    <rdfs:label xml:lang="ja">ワム!</rdfs:label>
+    <rdfs:label xml:lang="ko">왬!</rdfs:label>
+    <rdfs:label xml:lang="fr">Wham! (revue)</rdfs:label>
+    <rdfs:label xml:lang="nl">Wham! (band)</rdfs:label>
+    <rdfs:label xml:lang="it">Wham!</rdfs:label>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Dance-pop_groups"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Sony_Music_UK_artists"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:English_male_musical_duos"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:1981_establishments_in_England"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Musical_groups_from_Hertfordshire"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Innervision_Records_artists"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Wham!"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Entertainers_from_Bushey"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Musical_groups_established_in_1981"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Columbia_Records_artists"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:1986_disestablishments_in_England"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Musical_groups_disestablished_in_1986"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Epic_Records_artists"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Second_British_Invasion_artists"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:English_pop_music_duos"/>
+    <dct:subject rdf:resource="http://dbpedia.org/resource/Category:Brit_Award_winners"/>
+    <foaf:homepage rdf:resource="http://www.georgemichael.com"/>
+    <foaf:depiction rdf:resource="http://commons.wikimedia.org/wiki/Special:FilePath/Wham!_logo.svg"/>
+    <foaf:depiction rdf:resource="http://commons.wikimedia.org/wiki/Special:FilePath/Wham!_circa_1984-1985_(editing).jpg"/>
+    <prov:wasDerivedFrom rdf:resource="http://en.wikipedia.org/wiki/Wham!?oldid=1311541610&amp;ns=0"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Fantastic_(Wham!_album)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/The_Final_(album)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Where_Did_Your_Heart_Go%3F"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Second_British_Invasion"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Stylorouge"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Do_They_Know_It's_Christmas%3F"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Kiki_Dee"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Columbia_Records_artists"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Sony_Music_UK_artists"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/National_Exhibition_Centre"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Bushey"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Last_Christmas"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Goring-on-Thames"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Club_Fantastic_Tour"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Elton_John"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Sony_Music"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Make_It_Big"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Keren_Woodward"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Joe_McElderry"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wrap_Her_Up"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/The_Final_(concert)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wembley_Stadium_(1923)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Monaco"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Everything_She_Wants"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:1986_disestablishments_in_England"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Musical_groups_disestablished_in_1986"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/The_Big_Tour"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham_Rap!_(Enjoy_What_You_Do)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Nikita_(song)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Epic_Records_artists"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:English_pop_music_duos"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Second_British_Invasion_artists"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wake_Me_Up_Before_You_Go-Go"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/The_Style_Council"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Dee_C._Lee"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Katharine_Hamnett"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Was_(Not_Was)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Innervision_Records"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Paul_Weller"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Billboard_Hot_100"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Columbia_Records"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Ska"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Rolling_Stone"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Culture_Club"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Rio_de_Janeiro"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Jazz_Summers"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Pop_music"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Happy_Birthday_to_You"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Queen_(band)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/John_Harris_(critic)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Andrew_Ridgeley"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Watford"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Pepsi_&amp;_Shirlie"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Bananarama"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Club_Fantastic_Megamix"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/George_Michael"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Young_Guns_(Go_for_It)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Bad_Boys_(Wham!_song)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Musical_groups_from_Hertfordshire"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Faith_World_Tour"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Freddie_Mercury"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Innervision_Records_artists"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Bushey_Meads_School"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Careless_Whisper"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Helen_DeMacque"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/I'm_Your_Man_(Wham!_song)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Brazil"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Whamamerica!"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Simon_Napier-Bell"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Hertfordshire"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Club_Tropicana"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Male_musical_duos"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Lindsay_Anderson"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Musical_groups_established_in_1981"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Shirlie_Holliman"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/The_X_Factor_(UK)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Formula_Three"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Live_Aid"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:People_from_Bushey"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:1981_establishments_in_England"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Estádio_do_Maracanã"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Music_from_the_Edge_of_Heaven"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Top_of_the_Pops"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/The_Edge_of_Heaven"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Son_of_Albert"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Billboard_Year-End_Hot_100_singles_of_1985"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Epic_Records"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Deon_Estus"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Duran_Duran"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/David_Cassidy"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Encore"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Freedom_(Wham!_song)"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Rock_in_Rio"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Category:Brit_Award_winners"/>
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!_in_China:_Foreign_Skies"/>
+    <dbo:wikiPageExternalLink rdf:resource="https://www.rollingstone.com/artists/wham"/>
+    <dbo:wikiPageExternalLink rdf:resource="http://www.georgemichael.com"/>
+    <dbo:wikiPageExternalLink rdf:resource="http://www.georgemichaelconcerts.co.uk"/>
+    <dbo:description xml:lang="af">Britse musiekgroep</dbo:description>
+    <dbo:description xml:lang="hu">brit popegyüttes</dbo:description>
+    <dbo:description xml:lang="es">dúo musical británico</dbo:description>
+    <dbo:description xml:lang="fr">groupe de musique britannique</dbo:description>
+    <dbo:description xml:lang="cs">anglická hudební skupina</dbo:description>
+    <dbo:description xml:lang="mk">англиска поп-група</dbo:description>
+    <dbo:description xml:lang="oc">grop musical britanic</dbo:description>
+    <dbo:description xml:lang="pl">brytyjski zespół muzyczny</dbo:description>
+    <dbo:description xml:lang="it">gruppo musicale pop britannico</dbo:description>
+    <dbo:description xml:lang="sr">engleski pop duet</dbo:description>
+    <dbo:description xml:lang="da">britisk popgruppe</dbo:description>
+    <dbo:description xml:lang="en">British pop band</dbo:description>
+    <dbo:description xml:lang="ja">イギリスのポップデュオ (1981-1986)</dbo:description>
+    <dbo:description xml:lang="nl">Brits pop-duo</dbo:description>
+    <dbo:description xml:lang="sq">grup muzikor</dbo:description>
+    <dbo:description xml:lang="el">βρετανικό μουσικό συγκρότημα</dbo:description>
+    <dbo:description xml:lang="sv">brittisk musikduo</dbo:description>
+    <dbo:description xml:lang="sco">Breetish pop baund</dbo:description>
+    <dbo:description xml:lang="fi">brittiläinen yhtye</dbo:description>
+    <dbo:description xml:lang="ca">grup musical britànic</dbo:description>
+    <dbo:description xml:lang="sl">angleški pop duo</dbo:description>
+    <dbo:description xml:lang="de">britische Band</dbo:description>
+    <dbo:description xml:lang="ko">영국의 팝 듀오</dbo:description>
+    <dbo:thumbnail rdf:resource="http://commons.wikimedia.org/wiki/Special:FilePath/Wham!_circa_1984-1985_(editing).jpg?width=300"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Wham!"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Main"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:EngvarB"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Discogs_artist"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Portal_bar"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:!"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Commonscat"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Official_website"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:%22'"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Brit_British_Group"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Hatgrp"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Use_dmy_dates"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Authority_control"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:AllMusic"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Distinguish"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Billboard_Year-End_number_one_singles_1980–1999"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Redirect"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Reflist"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Short_description"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:George_Michael"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:Infobox_musical_artist"/>
+    <dbp:wikiPageUsesTemplate rdf:resource="http://dbpedia.org/resource/Template:URL"/>
+    <dbo:genre rdf:resource="http://dbpedia.org/resource/Dance-pop"/>
+    <dbo:genre rdf:resource="http://dbpedia.org/resource/Post-disco"/>
+    <dbo:genre rdf:resource="http://dbpedia.org/resource/Pop_music"/>
+    <dbp:genre xml:lang="en">dance-pop</dbp:genre>
+    <dbp:genre xml:lang="en">Pop</dbp:genre>
+    <dbp:genre xml:lang="en">post-disco</dbp:genre>
+    <dbp:genre xml:lang="en"></dbp:genre>
+    <dbp:name xml:lang="en">Wham!</dbp:name>
+    <dbo:activeYearsEndYear rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1986</dbo:activeYearsEndYear>
+    <dbo:activeYearsStartYear rdf:datatype="http://www.w3.org/2001/XMLSchema#gYear">1981</dbo:activeYearsStartYear>
+    <dbp:wordnet_type rdf:resource="http://www.w3.org/2006/03/wn/wn20/instances/synset-musician-noun-1"/>
+    <dbp:yearsActive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1981</dbp:yearsActive>
+    <dbp:caption xml:lang="en">Wham! in 1985: George Michael   and Andrew Ridgeley</dbp:caption>
+    <dbp:alt xml:lang="en">A black-and-white photograph of the members of the English pop duo Wham!, circa 1985.</dbp:alt>
+    <dbp:label xml:lang="en">Sony</dbp:label>
+    <dbp:label xml:lang="en">Epic</dbp:label>
+    <dbp:label xml:lang="en">Columbia</dbp:label>
+    <dbp:label xml:lang="en">Innervision</dbp:label>
+    <dbp:label xml:lang="en"></dbp:label>
+    <dbp:background xml:lang="en">group_or_band</dbp:background>
+    <dbo:background>group_or_band</dbo:background>
+    <dbo:recordLabel rdf:resource="http://dbpedia.org/resource/Columbia_Records"/>
+    <dbo:recordLabel rdf:resource="http://dbpedia.org/resource/Sony_Music"/>
+    <dbo:recordLabel rdf:resource="http://dbpedia.org/resource/Epic_Records"/>
+    <dbo:recordLabel rdf:resource="http://dbpedia.org/resource/Innervision_Records"/>
+    <dbp:origin xml:lang="en">Bushey, Hertfordshire, England, United Kingdom</dbp:origin>
+    <dbo:hometown rdf:resource="http://dbpedia.org/resource/Bushey"/>
+    <dbo:hometown rdf:resource="http://dbpedia.org/resource/Hertfordshire"/>
+    <dbo:hometown rdf:resource="http://dbpedia.org/resource/England"/>
+    <foaf:isPrimaryTopicOf rdf:resource="http://en.wikipedia.org/wiki/Wham!"/>
+    <dbo:formerBandMember rdf:resource="http://dbpedia.org/resource/Andrew_Ridgeley"/>
+    <dbo:formerBandMember rdf:resource="http://dbpedia.org/resource/George_Michael"/>
+    <dbp:pastMembers xml:lang="en">* George Michael
+* Andrew Ridgeley</dbp:pastMembers>
+    <dbp:discography rdf:resource="http://dbpedia.org/resource/Wham!_discography"/>
+    <schema1:sameAs rdf:resource="http://viaf.org/viaf/155628784"/>
+    <dbp:module rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">150</dbp:module>
+    <dbp:landscape xml:lang="en">yes</dbp:landscape>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Michael_Kiwanuka">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Breakers_'83">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Billboard_Year-End_Hot_100_singles_of_1986">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Carly_Rae_Jepsen">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Fantastic_(Wham!_album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Between_the_Lines_(Robyn_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Janey_Lee_Grace">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/You_Make_It_Feel_Like_Christmas">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Springtime!">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Cruisin'_Classics">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Hits_(compilation_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Last_Choir_Standing">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_Singles_Chart_number_ones_of_the_2020s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Whamamerica!">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wham_(disambiguation)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:wikiPageDisambiguates rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I_Dont_Know_How_But_They_Found_Me">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/John_McKenzie_(musician)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Eugene_Wolfgramm">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Mr._Vocalist_X'Mas">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wake_Up_Boo!">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Award_for_Outstanding_Contribution_to_Music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dick_Leahy">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Soul_Train_episodes">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pop_Idol_(series_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Your_Face_Sounds_Familiar_(Greek_series_4)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Hot_100_Airplay_number-one_singles_of_the_1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Billboard_Top_Hits:_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Danse_avec_les_stars_(season_8)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Faith_(George_Michael_album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_top-ten_singles_in_2022">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_2016_deaths_in_rock_and_roll">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Shirlie_Holliman">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Chocolate_Salty_Balls">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1985_in_British_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Live_Aid">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Fastlove">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jak_oni_śpiewają_(season_5)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Lego_Batman_Movie_(soundtrack)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Idols_(Danish_season_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Kao_kakao">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_X_Factor_(British_series_6)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Big_Brother_(British_series_9)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Platinum_singles_in_the_United_Kingdom_awarded_before_2000">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Where_Did_Your_Heart_Go%3F">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Charlie_Benante">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/H'its_Huge_'84">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_hits_of_2020_(Denmark)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/C._C._Catch">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Essential_Now_That's_What_I_Call_Christmas">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Let's_Dance_2011">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Act_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tayce">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Time_(Bros_album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I_Love_the_'80s_3-D">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Award_for_British_Video_of_the_Year">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/B.I.G_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Official_Vinyl_Singles_Chart_number_ones_of_the_2020s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Day_on_the_Green">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brian_Aris">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Your_Face_Sounds_Familiar_(Philippine_season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Renault_Clio_Cup_United_Kingdom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_2021">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Stranger_Things:_Music_from_the_Netflix_Original_Series,_Season_3">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2021_in_British_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_on_Ice_(series_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/We_Sing_Pop!">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Material_Girl">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Pacific_Age">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Christmas_Kisses_(EP)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Marcy_Playground">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2-4_Family">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_One_(Frankie_J_album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pulp_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Joe_McElderry">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Panic_(The_Smiths_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Second_British_Invasion_artists">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brainstorm_(American_band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Anne_Dudley">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_most-streamed_songs_on_Spotify">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/You_Can_Dance_–_Po_Prostu_Tańcz!_(season_6)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/George_Michael">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Hugh_Burns_(musician)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2008_in_British_music_charts">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Czech_cover_versions_of_songs">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Your_Face_Sounds_Familiar_Kids_(Philippine_season_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Lisa_Moorish">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_2022">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_NME_Award_winners">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Edge_of_Heaven">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Music_on_The_O.C.">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_reached_number_one_in_Austria">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Sutton_Coldfield">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Got_to_Dance">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bailando_2010">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Workers_Indoor_Arena">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Andy_Hamilton_(pop_saxophonist)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/One_More_Sleep">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/VG-lista_1964_to_1994">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Taylor_Swift_Holiday_Collection">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_funk">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Awards_1986">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Guido_Karp">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Official_Audio_Streaming_Chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Popular_music_in_Sweden">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(Australian_season_4)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Twenty_Five_(album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Empty_Orchestra">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Juno_Awards_of_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Andrew_Ridgeley">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:pastMemberOf rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_with_the_most_UK_top-ten_singles">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_best-selling_Christmas_singles_in_the_United_States">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_hits_of_2021_(Denmark)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1984_in_British_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_2003">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jak_oni_śpiewają_(season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Sausage_Party">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/WHAM!">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:wikiPageRedirects rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/June_1963">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Karaoke_Revolution_songs">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_million-selling_singles_in_the_United_Kingdom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Nicola_Sturgeon">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Awards_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_songs_in_Glee_(season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/...And_a_Happy_New_Year">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Alone_at_Prom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Top_of_the_Pops_40th_Anniversary_1964–2004_DVD">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Sky_and_Sand">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_X_Factor_(British_series_8)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Zbyněk_Drda">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Senri_Oe">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1980s_in_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Merry_Christmas_Donna">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Zemmoa_Covers">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:note rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Nika_Futterman">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Big_Time_(Whigfield_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Shoot_the_Dog">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Boom_Crash_Opera_(album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Charity_record">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2021_deaths_in_the_United_States_(July–December)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Lost_in_the_80s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Ashley_Tisdale">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Matthias_Reim">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wham!_discography">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Class_Dismissed_(TV_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tvoje_lice_zvuči_poznato_(Croatian_season_5)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_reached_number_one_on_the_Danish_Singles_Chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Hits_4">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1997_in_British_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Freedom_(Wham!_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_hits_of_2022_(Austria)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/You_Get_What_You_Give_(song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Kissing_a_Fool_(song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/TOWIE_Live">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Queens_Hall,_Leeds">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_songs_about_London">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_hits_of_1985_(Mexico)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_1986_(Ireland)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Faith_Tour">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(American_season_25)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_Singles_Chart_Christmas_number_twos">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Club_Tropicana">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Everything_She_Wants">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I_Feel_for_You">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Deutschland_sucht_den_Superstar_(season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Gabrielle_(singer)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/New_wave_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(Australian_season_9)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Danse_avec_les_stars_(season_7)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Ministry_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/American_Idol_(season_7)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I_Want_Your_Sex">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Kate_Bush">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Star_People_(song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Mask_Singer_(French_TV_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jingle_Bells/U_Can't_Touch_This">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_top-ten_singles_in_1986">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Dutch_Top_40_number-one_singles_of_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wham!_(pop_duo)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:wikiPageRedirects rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Band_Aid_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_Stars_(Austrian_season_8)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Singles:_Echoes_from_the_Edge_of_Heaven">
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_X_Factor_(British_series_13)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/American_Music_Award_for_Favorite_Pop/Rock_Song">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Young_Guns_(Go_for_It)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brixton_Academy">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Department_of_Health_and_Social_Security">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_albums_containing_a_hidden_track:_W">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Juno_Award_for_Best_Selling_Single">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Better_the_Devil_You_Know_(Sonia_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pet_Shop_Boys">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_number_ones_of_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_onomatopoeias">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Drag_Race_discography">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Taniec_z_Gwiazdami_(season_20)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_from_the_1980s_(New_Zealand)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Classic_hits">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Shinee_discography">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/BEEB">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Columbia_Records">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Santa_Tell_Me">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Strictly_Come_Dancing_(series_20)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I_Can't">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pocket_Rockers">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Crash!_Boom!_Bang!_Tour">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Japan_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Cash_Box_Top_100_number-one_singles_of_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/New_Zealand_top_50_singles_of_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_10_singles_for_2020_in_Australia">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1982_in_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_1983">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/ZX_Spectrum_software">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Done_for_Me">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/64_Spoons">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Atomic_Tom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Chris_Fleming_(comedian)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Sony_Music_artists">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Taniec_z_Gwiazdami_(season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Picture_disc">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Last_Christmas_(film)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Only_Way_Is_Up">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tommy_Eyre">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_2019_(Finland)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Ivor_Novello_Award_winners_and_nominees_(1970s–1980s)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Johnny_Rogan">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(South_Korean_season_3)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_songs_recorded_by_Bastille">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pop_Idol_(series_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Epic_Records">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tvoje_lice_zvuči_poznato_(Croatian_season_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Top_of_the_Pops_presenters">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wake_Me_Up_Before_You_Go-Go">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_10_singles_for_2019_in_Australia">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/American_Idol_(season_6)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Josie_James">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Last_Christmas">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/El_Gran_Show_(season_5)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/One_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_reached_number_one_on_the_Dutch_Top_40">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Greatest_Hits_(Train_album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Lost_Valentinos">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Sirius_XM_Radio_channels">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Final_(album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Same_Difference">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_songs_in_Glee_(season_4)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Melody_Maker_number-one_singles_of_the_1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Brit_Awards_ceremonies">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_top-ten_singles_in_2021">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Andy_Richards">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Richard_Karn">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_hits_of_2018_(Denmark)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Mark_Fisher_(musician)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Zoolander">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(American_season_28)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Self_Control_(Raf_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_1984_(Canada)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Just_Dance_Now">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Maurice_Oberstein">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_dance-pop_artists">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_European_number-one_hits_of_1986">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Raunchy_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_popular_Christmas_singles_in_the_United_States">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Best_of_Wham!:_If_You_Were_There...">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bravo_Otto">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wham">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:wikiPageRedirects rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Make_It_Big">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Zhao_Ziyang">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Club_Fantastic_Tour">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_1986">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Award_for_Best_New_Artist">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_2020">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/George_Michael:_A_Different_Story">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Club_Fantastic_Megamix">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/RuPaul's_Drag_Race_UK_(series_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_number-one_singles_of_the_1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wrap_Her_Up">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Sick-Love_(album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Choose_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Good_Charlotte">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Stephen_Jones_(milliner)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Deaths_in_October_2021">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wham!_UK">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:wikiPageRedirects rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Saas-Fee">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Live_Lounge_cover_versions">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Rock_in_Rio">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/She_Wants_You">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/New_Zealand_Idol_(season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Frog's_Legacy">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_on_Ice_(German_season_4)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Adam_Spencer">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1982_in_British_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Strictly_Come_Dancing_(series_7)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Destroy_Rock_&amp;_Roll_(song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dutch_Top_40">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Let's_Dance_2006">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pepsi_&amp;_Shirlie">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Billboard_Year-End_Hot_100_singles_of_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/David_Price_Racing">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/LGBT_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Katharine_Hamnett">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Exile_(Japanese_band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jungle_Love_(Family_Guy)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_the_2020s_(Sweden)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bryony_Kimmings">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bag_It_Up">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pikes_Hotel">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bromance">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Hot_Adult_Contemporary_number_ones_of_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Christmas_Time_(Don't_Let_the_Bells_End)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_10_singles_in_2016_(France)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Son_of_Albert">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_albums_in_2019">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Ice_on_Fire">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dear_Pop_Singer">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_X_Factor_(British_series_4)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Now_That's_What_I_Call_the_80s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Lip_Sync_Battle_episodes">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_25_albums_for_1985_in_Australia">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Keren_Woodward">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jon_Morter">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_number_ones_of_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Award_for_British_Single">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Chyna_Doll_(album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bad_(U2_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Screen_3">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Official_Vinyl_Singles_Chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Paradise_Garage">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Careless_Whisper">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/UK_Singles_Chart_records_and_statistics">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Circle_(Scala_&amp;_Kolacny_Brothers_album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Part_Time_Punks">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Top_of_the_Pops">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Singer_in_the_Mask">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Lightyears">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wham!_in_China:_Foreign_Skies">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Yamaha_SHS-10">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wake_Up,_Girls!">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Guilty_Pleasures_(Glee)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Only_Way_Is_Essex">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Soup_Dragons">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Music_of_the_United_Kingdom_(1980s)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Now_That's_What_I_Call_80s_Dance">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Crazy_Frog_Presents_More_Crazy_Hits">
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Danny_John-Jules">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2016_deaths_in_American_television">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Masked_Singer_Switzerland">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2016_in_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/El_Gran_Show_(season_6)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Big_Tour">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2021_in_American_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_Brasil_(season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pride_(2014_film)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:writer rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Innervision_Records">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_albums_in_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Lucas_Silveira">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Absolute_Christmas">
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_best-selling_singles_in_the_United_Kingdom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Nation's_Favourite">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/As_(song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Everybody_Dance_Now_(album)">
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Candybar_Express">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Stevie_Vann">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Naughty_Naughty_(album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(Australian_season_15)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_European_number-one_hits_of_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/UK_Singles_Chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Second_British_Invasion">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_in_Australia_during_the_1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Andy_Morahan">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(American_season_13)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_10_singles_for_2021_in_Australia">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Get_Warmer">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Don't_Stop_Believing_(TV_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/25_Live">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Channel_4_Top_Ten_(TV_program)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Idols_4">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Gary_Crowley">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wadebridge">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Egyptians_in_the_United_Kingdom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2022_in_American_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Music_and_Lyrics">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Just_Dance_2017">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_with_the_most_UK_top-ten_albums">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bad_Boys_(Wham!_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wham_Rap!_(Enjoy_What_You_Do)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Good_Night_Oppy">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_by_number_of_UK_Singles_Chart_number_ones">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tvoja_tvár_znie_povedome">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Grammy_Award_for_Best_Music_Film">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_Singles_Chart_number_ones_of_the_1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Epic_Records_artists">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_downloadable_English_songs_for_the_SingStar_series">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Joe_Isgro">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_on_Ice_(German_season_5)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_albums_in_1986">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Iration">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Voice:_la_plus_belle_voix_(season_6)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_10_singles_for_2022_in_Australia">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Cash_Box_Top_100_number-one_singles_of_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tvoje_tvář_má_známý_hlas">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_charts_and_number-one_singles_(1969–1988)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Now_That's_What_I_Call_Christmas!:_The_Signature_Collection">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_reached_number_one_on_the_Australian_albums_chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Glee:_The_Music,_The_Christmas_Album">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I'm_Your_Man_(Wham!_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Future_Islands_discography">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Do_They_Know_It's_Christmas%3F">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jingle_Bell_Ball">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Band_(rock_and_pop)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Second_Three_Years">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Miraval_Studios">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Masked_Singer_NZ">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_number-ones_by_British_artists">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Awards_2017">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Music_of_the_Millennium_III">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/La_Musique_Populaire">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2020_in_American_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Now_–_The_Christmas_Album">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Just_Dance_(video_game_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Juno_Award_for_International_Album_of_the_Year">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Patrick_Jurdić">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Matt_Terry">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dansefeber_(season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_albums_in_Australia_during_the_1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Guardians_Drum_and_Bugle_Corps">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/American_Video_Awards">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2016_in_the_United_Kingdom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Australian_chart_achievements_and_milestones">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Smash_Hits_Poll_Winners_Party">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Strictly_Come_Dancing_(series_12)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Whamageddon">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Cornwall_Coliseum">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_hits_of_2021_(Germany)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1983_in_British_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_NME_covers">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/KDGE">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_acts_who_appeared_on_American_Bandstand">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/All_About_Eve_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_reached_number_one_on_the_Australian_singles_chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Your_Face_Sounds_Familiar_(Greek_series_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Saturday_Sessions:_The_Dermot_O'Leary_Show">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Christmas_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Taniec_z_Gwiazdami_(season_16)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/It_Was_a..._(Masked_Christmas)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Video_on_Trial_(season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Unorthodox_Jukebox">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_tenors_in_non-classical_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Moves_like_Jagger">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Taniec_z_Gwiazdami_(season_26)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_Singles_Chart_Christmas_number_ones">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_albums_in_1997">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Courage_My_Love">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I_Love_the_'80s_(American_TV_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Rock_Profile_episodes">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Crash!_Boom!_Bang!">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Southern_Star_Amphitheatre">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Save_Your_Tears">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Let's_Dance_(German_season_3)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jason_Iley">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/BRT_Top_30_number-one_hits_of_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Goldbergs_(season_7)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_Albums_Chart_number_ones_of_the_1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Elton_John">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Shane_Richie">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/A_Very_Glee_Christmas">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Goldfish_Problem">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Spandau_Ballet">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wham_(JoJo's_Bizarre_Adventure)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/British_hip_hop">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Let's_Sing_and_Dance">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Simon_Napier-Bell">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bridget_Jones:_The_Edge_of_Reason">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Roland_Juno-60">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_albums_in_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I_Hear_Talk">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_songs_recorded_by_Westlife">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Taniec_z_Gwiazdami_(season_7)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_best-selling_music_artists_in_the_United_Kingdom_in_singles_sales">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Idool_2011">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Strictly_Come_Dancing_(series_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Beavis_and_Butt-Head_episodes">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Michie_Tomizawa">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Magic_(TV_channel)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_25_albums_for_1998_in_Australia">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bleed_American">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_songs_in_SingStar_games_(PlayStation_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_albums_from_the_1980s_(New_Zealand)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Girlfriends_(Flight_of_the_Conchords)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_best-selling_albums_of_the_1980s_(Japan)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tony_Fletcher">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Duncan_Gibbins">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Glee_(TV_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_chart_achievements_and_milestones">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(Irish_series_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bummed">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Deaths_in_December_2016">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_reached_number_one_in_the_United_States">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Alex_Rider_characters">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_1984_(Ireland)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Graham_Broad">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Renault_Clio_Cup">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Dutch_Top_40_number-one_singles_of_1986">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I_Love_the_'80s_(British_TV_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tom_Watkins_(music_manager)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Red_Handed_Denial">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Everyday_Is_Christmas_(song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Molly:_Do_Yourself_a_Favour">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_10_singles_in_2021_(Ireland)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bailando_2021">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Forget_Me">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Guilt_by_Association_Vol._1">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tessa_Niles">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Ones">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_best-selling_singles_of_the_1900s_in_the_United_Kingdom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/King_of_Mask_Singer">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Cornish_musicians">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1983_in_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Now_That's_What_I_Call_the_80s_(American_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Radio_&amp;_Records_number-one_singles_of_the_1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dee_C_Lee">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Collective_(The_Collective_album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_and_albums_in_Sweden">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Awards">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pale_Waves">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_reached_number_one_on_the_U.S._Adult_Contemporary_chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_on_Ice_(series_10)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tvoje_lice_zvuči_poznato_(Croatian_season_3)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Where_Did_Your_Heart_Go%3F__Where_Did_Your_Heart_Go%3F__1">
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Coco_Lee">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2019_in_American_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_1985_(Canada)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Take_That">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_albums_in_1998">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Taniec_z_Gwiazdami_(season_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_performances_on_Top_of_the_Pops">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_BossHoss">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Holly_Beth_Vincent">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Helen_DeMacque">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Boogie_Box_High">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tallinn_Music_Week">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Anywhere_(Rita_Ora_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_reached_number_one_on_the_UK_Singles_Chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_The_Kelly_Clarkson_Show_episodes">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_posthumous_number_ones_on_the_UK_Singles_Chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Luís_Jardim">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Lipstick_Traces_(A_Secret_History_of_Manic_Street_Preachers)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_songs_which_have_spent_the_most_weeks_on_the_UK_Singles_Chart">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wii_Music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pop_duo">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Thomas_Anders">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Steve_Wright_(DJ)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Beste_Zangers">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/To_Hull_and_Back">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/We_Sing_UK_Hits">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Let's_Hear_It_for_the_Boy">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Everybody's_Problem">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(New_Zealand_series_8)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Cold_Case_(season_5)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_1982">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_1985_(Ireland)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Crazy_Hits">
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bailando_por_un_Sueño_2007">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_10_singles_in_2020_(Ireland)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_top-ten_singles_in_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Peter_Saville_(graphic_designer)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Nona_Reeves">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Purple_Rain_(song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_2019">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Craig_Sharpe">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/A_Different_Corner">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Classic_Pop_(magazine)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Pontus_Jansson">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_best-selling_singles_of_the_1980s_in_the_United_Kingdom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1986_in_British_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_200_number-one_albums_of_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Stars_in_Their_Eyes_episodes">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_cover_versions_of_Miracles_songs">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Il_cantante_mascherato">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bailando_por_un_Sueño_2008">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_awards_and_nominations_received_by_George_Michael">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Maine_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Poplar_Creek_Music_Theater">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wembley_Stadium_(1923)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://en.wikipedia.org/wiki/Wham!">
+    <foaf:primaryTopic rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Česko_Slovenská_SuperStar_(season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Hot_100_top-ten_singles_in_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Deutschland_sucht_den_Superstar_(season_5)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Music_from_the_Edge_of_Heaven">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Taniec_z_Gwiazdami_(season_18)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Australian_pop_music_awards">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/We_All_Stand_Together">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Boys_Club_(duo)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/American_Music_Award_for_Favorite_Country_Single">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Let's_Dance_(German_season_9)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Gwiazdy_tańczą_na_lodzie">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/American_Idol_(season_9)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Paul_Crowder">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_NME_number-one_singles_of_the_1980s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_X_Factor_(British_series_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_10_singles_in_2019_(Ireland)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Lindsay_Anderson">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Mother_Simpson">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Billboard_Year-End_Global_200_singles_of_2021">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/LTU_International">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Stylorouge">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Velvet_Noise_Extended">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_atheists_in_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_2018">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_hits_of_1986_(Flanders)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Juliet_Simms">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Damien_Quintard">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Charlie's_Angels_(2000_film)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jazz_Summers">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_music_artists_and_bands_from_London">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bushey">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Marquee_Club">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Now_Smash_Hits">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Danceteria">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Ally_Brooke">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Praying_for_Time">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_best-selling_singles_in_Japan">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Freedom!_'90">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Walking_on_Sunshine_(film)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Big_Flame_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1986_in_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Ídolos_(season_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_the_2010s_(Sweden)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Gordon_Lewis_(producer_and_author)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Columbia_Records_artists">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Scala_&amp;_Kolacny_Brothers">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/I_Found_Heaven">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Miles_Tredinnick">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Troy_McLawhorn">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Strictly_Come_Dancing_(series_13)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Panayiotou_v._Sony_Music_Entertainment_(UK)_Ltd.">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Cocktail_Slippers">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/El_Gran_Show_(season_13)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Julio_Iglesias">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_King_of_Mask_Singer_episodes_(2018)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bez_(dancer)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/A.V._Undercover">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Don't_Let_the_Sun_Go_Down_on_Me">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Watchmen_(soundtrack)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Mint_Royale">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Why_Can't_I_Be_You%3F">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Merry_Christmas_(song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Wedding_Singer">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Strictly_Come_Dancing_(series_4)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Video_on_Trial_(season_4)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Final_(concert)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+    <dbp:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Someone_Wake_Me_Up">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_performers_on_Top_of_the_Pops">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Česko_Slovenská_SuperStar_(season_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Playlist">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Executive">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Sudirman_(singer)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brighton_Centre">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Le_grand_show">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/2019_(EP)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Deon_Estus">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Official_Vinyl_Singles_Chart_number_ones_of_the_2010s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Desmond_Askew">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_10_singles_for_2018_in_Australia">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/British_pop_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Whitley_Bay_Ice_Rink">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Taniec_z_Gwiazdami_(season_11)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Strictly_Come_Dancing_(series_10)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Timeline_of_musical_events">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/SloTop50">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Stop!_(Sam_Brown_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1997_in_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_albums_in_1983">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Akele_Hum_Akele_Tum">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/A_Santa_Cause:_It's_a_Punk_Rock_Christmas">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/To_Cut_a_Long_Story_Short">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Cascada">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_2020_(Slovenia)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Hits_1">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Roxette">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Collective_(band)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Deutschland_sucht_den_Superstar_(season_7)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Your_Face_Sounds_Familiar_Kids_(Philippine_season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Erlend_Øye">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_reached_number_one_in_Ireland">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(American_season_29)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Closer_(The_Chainsmokers_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Guy_Barker">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Lighthouse_(Poole)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/David_Austin_(singer)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Christmas_hit_singles_in_the_United_Kingdom">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Rupert_Everett">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_with_the_Stars_(American_season_2)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/H&amp;M">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Just_Dance_2">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Turn_to_Gold">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/MTV_(Czech_TV_channel)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Trevor_Key">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jess_Wright">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Jak_oni_śpiewają_(season_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/American_Music_Awards_of_1986">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Tim_Pope">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_gay,_lesbian_or_bisexual_people:_N–O">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Masked_Singer_(Bulgarian_TV_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1985_in_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_lead_vocalists">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Twenty_Five_(video)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Alphabeat">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Spell_(album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/The_Kwartet">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Advision_Studios">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Award_for_British_Group">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/April_1985">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Sixteen_Candles">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_top_25_singles_for_1984_in_Australia">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Billboard_Year-End_number-one_singles_and_albums">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Brit_Awards_1984">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Grammy_Award_for_Best_Pop_Performance_by_a_Duo_or_Group_with_Vocals">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Saturday_Superstore">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Christmas_Non-Stop_Carol">
+    <dbp:extra rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Braxton_Family_Christmas">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Everybody_Wants_to_Rule_the_World">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Marlo_Mortel">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Platinum_singles_in_the_United_Kingdom_awarded_since_2000">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Unreal_World_(album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_on_Ice_(series_9)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Music_of_Dance_Dance_Revolution">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1987_in_British_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_atheists_(surnames_N_to_Q)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Goodness_Gracious_Me_(TV_series)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Windlesham">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Bang_Bang_(Jessie_J,_Ariana_Grande_and_Nicki_Minaj_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_number-one_singles_of_2017_(Slovenia)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_artists_who_have_achieved_simultaneous_number-one_single_and_album_in_the_United_States">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Wade_Wilson_(film_character)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Edwina_Currie">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_UK_top-ten_singles_in_2017">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/MuchDance">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/El_Gran_Show_(season_3)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Gwiazdy_tańczą_na_lodzie_(season_1)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Hugh_Grant">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Richard_Hartley_(composer)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Can't_Smile_Without_You">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Let's_Dance_(David_Bowie_album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Ladies_&amp;_Gentlemen:_The_Songs_of_George_Michael">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Alien_Ant_Farm">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Perfect_(Ed_Sheeran_song)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Charlie_Morgan_(musician)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_Official_Audio_Streaming_Chart_number_ones_of_the_2020s">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Hits_2">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Regifted">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Let's_Sing_Country">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Ian_Ritchie_(producer)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Rio_(Duran_Duran_album)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Martin_Lewis_(humorist)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/1984_in_music">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Paul_Weller">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Strictly_Come_Dancing_(series_9)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Freedom_(Wham!_song)__Freedom__1">
+    <dbo:artist rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Perfect_(1985_film)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/List_of_post-disco_artists_and_songs">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://dbpedia.org/resource/Dancing_on_Ice_(series_7)">
+    <dbo:wikiPageWikiLink rdf:resource="http://dbpedia.org/resource/Wham!"/>
+  </rdf:Description>
+</rdf:RDF>

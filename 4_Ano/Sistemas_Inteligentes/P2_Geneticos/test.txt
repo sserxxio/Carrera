@@ -1,0 +1,108 @@
+Pregunta 1
+
+Aplica el operador de cruce a los siguientes cromosomas, teniendo en cuenta que en esta ocasión con pc=0.80 sí tocó cruzar y que los puntos de corte son los de índice n1=5 y n2=6 (empezando en índice 0). 
+Ten en cuenta que los elementos en dichos puntos de corte deben formar parte del segmento a considerar por el operador de cruce ordenado.
+
+[3, 6, 1, 8, 7, 5, 9, 2, 4]
+
+[8, 7, 6, 5, 2, 1, 4, 3, 9]
+
+
+
+Formato de ejemplo de la respuesta, con una lista de dos cromosomas resultantes por una ", ": 
+
+[[1, 2, 3, 4, 5, 6, 7, 8, 9], [9, 8, 7, 6, 5, 4, 3, 2, 1]]
+
+
+Pregunta 2
+
+Aplica la función de mutación individual sobre el cromosoma de abajo, teniendo en cuenta que pm=0.50 y que sí ha tocado mutar. 
+El gen involucrado es el de índice 8 (empezando en índice 0) mientras que el operador de intercambio deberá involucrar el gen en el índice 5.
+
+Cromosoma: [9, 5, 8, 3, 6, 4, 7, 1, 2]
+
+Formato de ejemplo de la respuesta: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+
+
+Pregunta 3
+
+Aplica el reemplazo generacional con elitismo (elite = 2), teniendo en cuenta que el fichero de localizaciones es './data/grafo8cidades.txt' y que los ascendientes y descendientes obtenidos en dicha iteración son los siguientes:
+
+Ascendientes:
+
+[7, 4, 6, 2, 3, 1, 5]
+[1, 3, 6, 4, 7, 2, 5]
+[4, 7, 5, 6, 1, 3, 2]
+[7, 2, 3, 5, 1, 4, 6]
+[2, 7, 3, 1, 6, 5, 4]
+[3, 1, 4, 7, 6, 2, 5]
+[5, 1, 7, 3, 4, 2, 6]
+[7, 4, 3, 6, 1, 5, 2]
+[3, 5, 6, 2, 4, 7, 1]
+[1, 4, 2, 3, 5, 7, 6]
+
+Descendientes:
+
+[3, 2, 6, 7, 1, 4, 5]
+[7, 1, 6, 5, 3, 2, 4]
+[3, 6, 4, 1, 2, 5, 7]
+[2, 3, 7, 1, 4, 5, 6]
+[2, 3, 6, 4, 1, 7, 5]
+[4, 2, 1, 7, 5, 3, 6]
+[7, 1, 6, 5, 4, 2, 3]
+[6, 1, 3, 2, 5, 7, 4]
+[5, 2, 1, 6, 7, 3, 4]
+[7, 5, 3, 1, 4, 2, 6]
+
+Formato de ejemplo, lista cromosomas con separados por ", " y ordenados por coste del camino de menor a mayor: 
+[[1, 2 , 3, 4, 5, 6, 7, 8, 9], [1, 2 , 3, 4, 5, 6, 7, 8, 9], …, [1, 2 , 3, 4, 5, 6, 7, 8, 9]]
+
+
+
+Pregunta 4
+
+Aplica el reemplazo generacional especificado en la práctica como mitades, teniendo en cuenta que el fichero de localizaciones es './data/grafo8cidades.txt' y que los ascendientes y descendientes obtenidos en dicha iteración son los siguientes:
+
+Ascendientes:
+
+[6, 5, 2, 7, 4, 1, 3]
+[5, 1, 7, 6, 4, 2, 3]
+[6, 2, 3, 4, 1, 5, 7]
+[5, 1, 3, 7, 4, 2, 6]
+[2, 6, 5, 3, 4, 7, 1]
+[2, 6, 7, 3, 5, 1, 4]
+[4, 1, 2, 5, 6, 7, 3]
+[5, 4, 2, 1, 7, 3, 6]
+[6, 3, 2, 1, 4, 7, 5]
+[1, 7, 6, 3, 4, 2, 5]
+
+Descendientes:
+
+[2, 1, 5, 7, 3, 6, 4]
+[7, 4, 5, 3, 2, 1, 6]
+[6, 4, 7, 2, 5, 1, 3]
+[7, 1, 2, 5, 6, 3, 4]
+[1, 5, 4, 7, 3, 2, 6]
+[6, 4, 3, 7, 5, 1, 2]
+[6, 1, 7, 2, 4, 5, 3]
+[6, 7, 2, 1, 4, 5, 3]
+[7, 4, 3, 2, 5, 6, 1]
+[4, 2, 6, 7, 5, 1, 3]
+
+Formato de ejemplo, lista de cromosomas separados por ", " y ordenados por coste del camino de menor a mayor: \[\[1, 2 , 3, 4, 5, 6, 7, 8, 9], \[1, 2 , 3, 4, 5, 6, 7, 8, 9], …, \[1, 2 , 3, 4, 5, 6, 7, 8, 9]]
+
+
+
+Pregunta 5
+
+Aplica la función de mutación cromosómica sobre el cromosoma de abajo, teniendo en cuenta que pm=0.11 y que se ha obtenido un vector como el indicado que indica si el gen-i debe mutar (i.e., 1 indica que debe mutar). Ten en cuenta que también se te indica qué índice debe utilizarse en el operador de intercambio en el caso de tener que mutar el gen-i.
+
+Cromosoma: [9, 5, 8, 3, 4, 7, 2, 6, 1]
+
+Vector de indicador de mutación: [1, 1, 1, 1, 0, 0, 0, 0, 0]
+
+Lista de genes para el operador de intercambio: [5, 6, 4, 4, 3, 3, 5, 5, 0]
+
+Formato de ejemplo de la respuesta: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+
