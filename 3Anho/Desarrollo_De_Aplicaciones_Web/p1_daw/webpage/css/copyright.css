@@ -1,0 +1,138 @@
+/*Estilo global*/
+@import url("styles.css");
+
+/*Quitamos margen por defecto del navegador*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 16px;
+}
+
+p {
+    font-family: inter;
+    text-align: justify;
+}
+
+h1, h2 {
+    font-family: inter;
+    text-transform: uppercase;
+}
+
+h2 {
+    font-size: clamp(1.5rem, 4vw, 2.5rem);
+}
+
+header h1 {
+    font-size: clamp(2rem, 7vw, 5rem);
+    text-align: center;
+}
+
+
+/*Contenido principal*/
+main {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.5rem,5vh,2rem);
+
+    margin-left: auto;
+    margin-right: auto;
+
+    margin-top: clamp(1rem, 17vh, 10rem);
+    margin-bottom: clamp(1rem, 12vh, 10rem);
+
+    width: 85vw;
+    max-width: 900px;
+
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+/*Escalado en pantalla más grande*/
+@media (min-width: 480px) {
+    main {
+        gap: clamp(1rem,8vh,4rem);
+        width: 80vw;
+        margin-top: clamp(1rem, 15vh, 7rem);
+        margin-bottom: clamp(1rem, 10vh, 7rem);
+    }
+}
+
+main #all {
+    display:flex;
+    flex-direction: column;
+    gap: clamp(0.5rem, 3vw, 1.5rem);
+    border-radius: clamp(1rem, 3vw, 2.5rem);
+    padding: clamp(1rem,3vw,4rem);
+    background-color: #ffffff;
+}
+
+#all section {
+    background-color: #ffffff;
+}
+
+
+/*Quitamos el marcador por defecto*/
+#all details summary::marker {
+    content:"";
+    display: none;
+}
+
+/*Encabezado*/
+#all details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: clamp(0.5rem, 3vw, 2rem);
+
+    padding: 0.3rem 1rem;
+    border-radius: clamp(0.5rem, 3vw, 1rem);
+    
+    background-color: #ffffff;
+    transition: transform 0.3s, opacity 0.3s; 
+}
+
+@media (min-width: 1024px) {
+    #all details summary {
+        padding: 0.7rem 2rem;
+    }
+}
+
+/*Añadimos nuestra propia flecha indicadora*/
+#all details summary::after {
+    content: "";
+    width: clamp(1rem,3.5vw,2.5rem);
+    height: clamp(1rem,3.5vw,2.5rem);
+    flex-shrink: 0; /*Que no se encoja*/
+
+    background-image: url("../copyright/copyright_media/arrow.svg");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    transition: transform 0.2s ease;
+}
+
+/*Al abrir que se gire la flecha*/
+#all details[open] summary::after {
+    transform: rotate(-180deg);
+}
+
+#all details summary:hover {
+    opacity: 0.7;
+    background-color: #ddebe5;
+}
+
+/*Contenido*/
+div.content {
+    padding: clamp(0.5rem, 3%, 3rem);
+    background-color: #ffffff;
+}
+
+
+
+
+
+

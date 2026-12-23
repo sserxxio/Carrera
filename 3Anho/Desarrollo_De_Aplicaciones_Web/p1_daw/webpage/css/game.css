@@ -1,0 +1,282 @@
+/*Estilo global*/
+@import url("styles.css");
+
+/*Quitamos margen por defecto del navegador*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Contenido con fondo*/
+.background-container {
+  position: relative;
+  overflow: hidden;
+}
+
+/*Pseudoelemento separado, para retocar la opacidad sin afectar al contenido*/
+.background-container::before {
+  content: ""; /*Obligatorio para que exista el pseudoelemento*/
+  position: absolute; /*Se estira para ocupar todo el contenedor*/
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  
+  background-image: var(--bg-image);
+
+  background-size:cover;
+  background-position: center;
+  background-attachment: fixed;
+  
+  z-index: -1; /*QUe se vea por defecto*/
+}
+
+/*Botón de volver*/
+#volver {
+    display: inline-block;
+    position: fixed;  /*FIjo en la esquina*/
+    bottom: clamp(0.5rem,1vh,1.5rem);
+    right: clamp(0.5rem,2vw,1rem);
+    z-index: 10;  /*Que se vea por encima*/
+    
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8);
+    transition: opacity 0.3s;
+}
+
+/*Línea de debajo*/
+#volver::after {
+    content: "";
+    position: absolute; /*Justo debajo*/
+    left: 0;
+    bottom: -0.1rem;
+    width: 0;
+    height: 2px;
+
+    background-color: white;
+    transition: width 0.3s ease;
+}
+
+#volver:hover {
+    opacity: 1;
+}
+
+#volver:hover::after {
+    width: 105%;
+}
+
+/*Hero con el logo*/
+#hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 85vh;
+    margin-bottom: clamp(2rem,5vh,7rem);
+}
+
+/*Logo*/
+#game-logo {
+    max-width: 80%;
+    max-height: 80%;
+    filter: drop-shadow(2px 2px 20px rgba(0,0,0,0.5));  /*Sombra para que se vea*/
+}
+
+/*Panel de overlay con el contenido*/
+.content-overlay {
+  padding: clamp(1rem, 7vw, 10rem);
+  padding-top: 15vh;
+  backdrop-filter: blur(3px);  /*Borroso por detrás*/
+}
+
+/*Escalado para pantalla grande*/
+@media (min-width: 1024px) {
+    .content-overlay {
+        padding-top: 30vh;
+        padding: clamp(3rem, 15vw, 20rem);
+    }
+}
+
+/*Trailer*/
+#trailer {
+  max-width: 900px;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: clamp(2rem, 20vh, 7rem);
+  border-radius: 1rem;
+  overflow: hidden;
+}
+
+#trailer video {
+  width: 100%;
+  max-width: 900px;
+}
+
+/*Subtítulo*/
+#main-text h2 {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-size: clamp(2rem, 6vw, 4rem);
+  color: white;
+}
+
+
+/*Texto*/
+#main-text p {
+  text-align: left;
+  color: white;
+  font-family: inter;
+  margin-bottom: 1.5rem;
+  font-size: clamp(1rem,2.5vw,1.2rem);
+}
+
+/*Para pantallas medio grandes, contenido en 2 columnas usando MULTICOL*/
+@media (min-width: 480px) {
+  #text-content {
+    column-count: 2;
+    column-gap: 2rem;
+  }
+}
+
+/*Plataformas*/
+#platforms {
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+    gap: 2vw;
+
+    margin: 5vh auto;
+    width: 100%;
+}
+
+/*Margen más grande en pantalla mediana-grande*/
+@media (min-width: 480px) {
+  #platforms {
+    margin: 10vh auto;
+  }
+}
+
+/*Enlaces de plataformas*/
+#platforms a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: clamp(2.5rem, 6.5vw, 4rem); 
+    height: clamp(2.5rem, 6.5vw, 4rem);
+     
+    background-color: #FFFFFF;
+    padding: clamp(0.2rem, 1vw, 0.4rem);
+    border-radius: 15%;
+
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+/*Logo de plataformas*/
+#platforms a svg {
+    width: 100%;
+    height: 100%;
+}
+
+
+#platforms a:hover {
+  opacity:0.5;
+  transform: rotate(3deg) translateY(-1vw);
+}
+
+#platforms a.xbox svg{
+    fill: #0e7a0d;
+}
+
+#platforms a.nintendo svg{
+    fill: #E60012;
+}
+
+#platforms a.playstation svg{
+    fill: #003087;
+}
+
+/*Carrusel*/
+#carousel-section {
+    margin-top: 10vh;
+    margin-bottom: 10vh;
+}
+
+/*Más margen con pantalla media-grande*/
+@media (min-width: 480px) {
+  #carousel-section {
+    margin-top: 20vh;
+    margin-bottom: 20vh;
+  }
+}
+
+#carousel-section h2{
+  text-align: left;
+  margin-left: clamp(1rem,5%,2.5rem);
+
+  font-size: clamp(1rem, 4vw, 3rem);
+  color: white;
+}
+
+/*Aspecto fijo*/
+#carousel {
+    width: 100%;
+    aspect-ratio: 16/9;
+}
+
+
+.carousel-inner {
+    height: 100%;
+    border-radius: 3vw;
+    overflow: hidden;
+}
+
+/*Controles centrados en vertical*/
+.carousel-control-prev,
+.carousel-control-next {
+    width: auto;
+    align-self: center;
+}
+
+/*Imagen del carrusel*/
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;  /*Que no se salga*/
+}
+
+/*Indicadores*/
+.carousel-indicators {
+    gap: clamp(0.2rem, 1vw,0.7rem);
+    justify-self: center;
+    width: fit-content;
+}
+
+/*Sobreesribimos los botones por defecto de bootstrap para que sean circulares*/
+.carousel-indicators button {
+    width: clamp(0.5rem, 1.2vw,0.7rem) !important;
+    height: clamp(0.5rem, 1.2vw,0.7rem) !important;
+
+    border-radius: 50%;
+    border: none;
+}
+
+/*Transición para los elementos que entren en pantalla*/
+#trailer,
+#main-text h2,
+#text-content,
+#platforms,
+#carousel-section {
+    opacity: 0;
+    transform: translateY(10vh);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+/*Clase para cuando se muestren, que se trasladen a su posición final*/
+.show {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
+}
+

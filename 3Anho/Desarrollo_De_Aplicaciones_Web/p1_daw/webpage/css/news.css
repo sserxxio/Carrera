@@ -1,0 +1,220 @@
+/* ESTILO GLOBAL */
+
+@import url("styles.css");
+
+/* TITULO */
+
+img.portada{
+    margin-top: 5rem;
+    margin-left: 3rem;
+    border-radius: 0.9375rem;
+    width: 90%;
+}
+
+h1.main {
+  text-transform: uppercase;
+  font-family: etna;
+  color: #10002b;
+  text-align: left;
+  font-size: clamp(3rem, 8vw, 6.25rem);
+  margin-bottom: 0;
+  margin-left: 3rem;
+}
+
+p.subtitulo {
+  text-transform:none;
+  text-align: left;
+  margin-top: -1rem;
+  margin-left: 3rem;
+}
+
+p.autor{
+  text-transform:none;
+  text-align: left;
+  margin-top: -1rem;
+  margin-left: 3rem;
+  font-size: 2rem;
+  font-style: italic;
+}
+
+p{
+  text-align: left;
+  margin-top: 2rem;
+  margin-left: 3rem;
+  font-size: 2rem;
+  font-family: inter;
+}
+
+
+/* GENERAL SECCIONES */
+
+h2 {
+  text-transform: uppercase;
+  font-family: etna;
+  color: rgb(16, 0, 43);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+h2 a {
+    text-decoration: none;
+    color: rgb(16, 0, 43);
+}
+h2 a:hover{
+    color: rgb(34, 11, 73);
+}
+
+.contenedor {
+  height: 60svh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(2rem, 8vw, 12rem);
+}
+
+.contenedor a {
+  width: 100%;
+  max-width: 43.75rem;
+  display: block;
+}
+.contenedor .derecha {
+    text-align: right;
+}
+
+
+/* SECCION DE NOTICIAS */
+
+.noticiasBack{
+    display: flex;
+    flex-direction: column;
+    margin-top: 0px;
+    
+    background-color: #7ad3f5;
+    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.2));
+}
+h2.noticias {
+  margin-top: 2rem;
+  text-align: center;
+  font-weight: lighter;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+h2.noticias a {
+    font-weight: lighter;
+    color: rgb(255, 255, 255)
+}
+h2.noticias a:hover{
+    color: rgb(209, 205, 147)
+}
+
+.carruselLinea {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 1.25rem;
+  width: 100%;
+  margin-bottom: 3rem;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  top: 50%;
+  transform: translateY(-50%);
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #6892d6;
+  border-radius: 50%;
+  width: 3rem;
+  height: 3rem;
+  background-size: 60%;
+}
+.card {
+    width: 15.625rem; /* 250px */
+    height: 18.75rem; /* 300px */
+    border-radius: 0.9375rem;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    background-color: #6892d6;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 0.625rem;
+    margin-top: 1rem;
+    
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card .titulo {
+  font-size: 1.25rem;
+  margin: 0;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+.card .desc {
+  font-size: 1rem;
+  color: rgb(255, 255, 255);
+}
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+.card-link:hover .card {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+.card img {
+    width: 100%;
+    height: 50%;
+    border-radius: 10px 10px 10px 10px;
+}
+
+/* JUEGOS */
+
+h2.juegos {
+  font-size: clamp(2.5rem, 6vw, 4.375rem);
+  width: 12.5rem;
+  margin-right: clamp(2rem, 6vw, 9rem);
+}
+
+.juegosBack {
+  margin-top: 9.375rem;
+}
+h2.juegos a {
+    color: rgb(65, 105, 201);
+}
+h2.juegos a:hover{
+    color: rgb(119, 153, 231);
+}
+
+
+/* EQUIPOS */
+
+h2.equipo {
+  font-size: clamp(2.5rem, 6vw, 4.375rem);
+}
+
+p.equipo {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  width: 20.625rem;
+  text-align: center;
+	color: #ac9cdc;
+}
+h2.equipo a {
+    color: rgb(255, 255, 255)
+}
+h2.equipo a:hover{
+    color: rgb(195, 213, 255)
+}
+
+.equipoBack{
+    margin-bottom: 0px;
+    background-image: url("../main/main_media/EquipoBackground.png");
+    
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 900px;
+    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.3));
+    margin-top: 6.25rem;
+    background-size: cover;
+    min-height: 56.25rem;
+}

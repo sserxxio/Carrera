@@ -1,0 +1,205 @@
+[
+    {
+        "id": "geometry-dash",
+        "title": "Geometry Dash",
+        "articleParagraphs": [
+            "Simple de entender, imposible de dominar.",
+            "Geometry Dash es puro ritmo y reflejos: salta, vuela y esquiva al compás de una banda sonora que no perdona."
+        ],
+        "image": "games_media/geometryDash/geometryDash_cover.webp",
+        "featured": false,
+        "platforms": ["steam"],
+        "popup": {
+            "textParagraphs": [
+                "Geometry Dash es un juego de plataformas rítmico en el que controlas una figura que avanza automáticamente al ritmo de la música.",
+                "Con un solo botón y niveles diseñados al milímetro, cada obstáculo exige precisión absoluta. Un error y vuelves al principio."
+            ],
+            "image": "games_media/geometryDash/geometryDash_banner.webp"
+        },
+        "detailPage": {
+            "banner": "../games/games_media/geometryDash/geometryDash_banner.webp",
+            "logo": "games_media/geometryDash/geometryDash_logo.webp",
+            "subtitle": "El desafío rítmico que definió una era",
+            "video": "games_media/geometryDash/geometryDash_trailer.webm",
+            "textParagraphs": [
+                "Geometry Dash es una prueba de resistencia mental y memoria muscular. Desde su lanzamiento, su premisa de <strong>'un solo toque'</strong> esconde una dificultad legendaria donde la música marca el camino entre la victoria y el fracaso.",
+                "Su corazón reside en el <strong>Editor de Niveles</strong>, donde la comunidad ha creado millones de escenarios, desde obras artísticas hasta desafíos imposibles. Esta libertad permite una evolución constante con nuevas mecánicas y vehículos únicos.",
+                "Al jugar, te unes a una comunidad global que comparte récords y música original. No es solo llegar al final, sino dominar el flujo de información visual y auditiva. ¿Tienes los reflejos necesarios?"
+             ],
+            "images": [
+                "games_media/geometryDash/geometryDash1.webp",
+                "games_media/geometryDash/geometryDash2.webp",
+                "games_media/geometryDash/geometryDash3.webp",
+                "games_media/geometryDash/geometryDash4.webp",
+                "games_media/geometryDash/geometryDash5.webp",
+                "games_media/geometryDash/geometryDash6.webp",
+                "games_media/geometryDash/geometryDash7.webp",
+                "games_media/geometryDash/geometryDash8.webp"
+            ],
+            "bgcolor": "rgba(22, 4, 72, 0.9)"
+        }
+    },
+    {
+        "id": "hollow-knight",
+        "title": "Hollow Knight",
+        "articleParagraphs": [
+            "Bajo la tierra hay un reino olvidado. Y algo en él no quiere que lo encuentres.",
+            "Explora catacumbas, derrota jefes imposibles y descubre una historia contada sin palabras."
+        ],
+        "image": "games_media/hollowKnight/hollowKnight_cover.webp",
+        "featured": true,
+        "featuredData": {
+            "title": "Bichos y cavernas",
+            "description": "Un emotivo juego, con una ambientación única. No te lo pierdas.",
+            "image": "games_media/hollowKnight/hollowKnight_featured.webp"
+        },
+        "platforms": ["steam", "nintendo", "xbox","playstation"],
+        "popup": {
+            "textParagraphs": [
+                "Hollow Knight es un ambicioso juego de acción y exploración ambientado en Hallownest, un antiguo reino de insectos oculto bajo la tierra.",
+                "Controlas a un pequeño caballero silencioso que debe descender a las profundidades para descubrir qué corrompió ese mundo.",
+                "Con un combate preciso, un mapa enorme interconectado y una banda sonora orquestal, es uno de los mejores juegos independientes de la última década."
+            ],
+            "image": "games_media/hollowKnight/hollowKnight_banner.webp"
+        },
+        "detailPage": {
+            "banner": "../games/games_media/hollowKnight/hollowKnight_banner.webp",
+            "logo": "games_media/hollowKnight/hollowKnight_logo.png",
+            "subtitle": "Desciende al corazón de Hallownest",
+            "video": "games_media/hollowKnight/hollowKnight_trailer.webm",
+            "textParagraphs": [
+                "Hollow Knight es un <strong>Metroidvania</strong> magistral que te sumerge en las ruinas de Hallownest. La narrativa se descubre explorando restos de edificios y detalles del entorno, sumergiéndote en un mundo sumido en una extraña infección.",
+                "El combate es minimalista pero profundo. Con tu aguijón y hechizos, enfrentarás a más de <strong>150 enemigos</strong> y jefes finales. El sistema de amuletos permite personalizar tu estilo, ya sea enfocado en ataque, velocidad o defensa.",
+                "El arte dibujado a mano crea una atmósfera melancólica única en cada bioma. Junto a sus expansiones gratuitas, ofrece una experiencia de más de 60 horas que define la excelencia en los videojuegos independientes."
+            ],
+            "images": [
+                "games_media/hollowKnight/hollowKnight1.webp",
+                "games_media/hollowKnight/hollowKnight2.webp",
+                "games_media/hollowKnight/hollowKnight3.webp",
+                "games_media/hollowKnight/hollowKnight4.webp",
+                "games_media/hollowKnight/hollowKnight5.webp"
+            ],
+            "bgcolor": "rgba(10, 31, 34, 0.9)"
+        }
+    },
+    {
+        "id": "mosa-lina",
+        "title": "Mosa Lina",
+        "articleParagraphs": [
+            "Cada partida es diferente. Cada herramienta, un misterio.",
+            "Mosa Lina te lanza al vacío con objetos absurdos y te pide que llegues al otro lado."
+        ],
+        "image": "games_media/mosaLina/mosaLina_cover.webp",
+        "featured": false,
+        "platforms": ["steam","nintendo"],
+        "popup": {
+            "textParagraphs": [
+                "Mosa Lina es un juego de plataformas roguelike en el que cada run te entrega un conjunto aleatorio de herramientas extravagantes para superar niveles",
+                "No hay una solución correcta: hay que improvisar, experimentar y abrazar el caos para encontrar el camino."
+            ],
+            "image": "games_media/mosaLina/mosaLina_banner.webp"
+        },
+        "detailPage": {
+            "banner": "../games/games_media/mosaLina/mosaLina_banner.webp",
+            "logo": "games_media/mosaLina/mosaLina_logo.webp",
+            "subtitle": "El antijuego de plataformas definitivo",
+            "video": "games_media/mosaLina/mosaLina_trailer.webm",
+            "textParagraphs": [
+                "Mosa Lina es un <strong>'Immersive Sim Lite'</strong> donde los niveles parecen imposibles hasta que aprendes a romper el juego. Al inicio, recibes herramientas al azar, como imanes o granadas, para superar cada escenario.",
+                "La magia reside en la colisión de mecánicas. El juego te premia por ser <strong>creativo bajo presión</strong>; si fallas, tanto el nivel como tus herramientas cambian, garantizando que nunca juegues la misma partida dos veces.",
+                "Con una estética minimalista, es una experiencia cruda de experimentación pura. Es ideal para quienes buscan saltar directo a puzzles de físicas donde el único límite es tu capacidad para improvisar con lo que el azar te ofrece."
+            ],
+            "images": [
+                "games_media/mosaLina/mosaLina1.webp",
+                "games_media/mosaLina/mosaLina2.webp",
+                "games_media/mosaLina/mosaLina3.webp",
+                "games_media/mosaLina/mosaLina4.webp"
+            ],
+            "bgcolor": "rgba(39, 17, 56, 0.9)"
+        }
+    },
+    {
+        "id": "peak",
+        "title": "PEAK",
+        "articleParagraphs": [
+            "Escala montañas imposibles junto a tus amigos, o a pesar de ellos, según el caso.",
+            "Llegaréis a la cima, o acabaréis discutiendo en el campamento base?"
+        ],
+        "image": "games_media/peak/peak_cover.webp",
+        "featured": true,
+        "featuredData": {
+            "title": "Te gusta escalar?",
+            "description": "Porque si te gusta escalar, y sobre todo ver como tus amigos se caen, entonces PEAK es tu juego.",
+            "image": "games_media/peak/peak_featured.webp"
+        },
+        "platforms": ["steam"],
+        "popup": {
+            "textParagraphs": [
+                "PEAK es un juego de escalada cooperativa donde tú y hasta tres amigos debéis llegar a la cima de montañas brutalmente difíciles.",
+                "Cada caída, cada resbalón y cada momento de pánico es compartido. La cuerda que os une puede salvaros... o arrastraros a todos al abismo.",
+                "La cuerda que os une puede salvaros... o arrastraros a todos al abismo."
+            ],
+            "image": "games_media/peak/peak_banner.webp"
+        },
+        "detailPage": {
+            "banner": "../games/games_media/peak/peak_banner.webp",
+            "logo": "games_media/peak/peak_logo.webp",
+            "subtitle": "La cima es solo el principio de tus problemas",
+            "video": "games_media/peak/peak_trailer.webm",
+            "textParagraphs": [
+                "PEAK es un simulador de escalada que funciona como experimento social. Estás unido a tus compañeros por una <strong>cuerda con físicas reales</strong>: si uno resbala, la inercia afectará a todo el grupo, creando caos y heroísmo.",
+                "Debes controlar manualmente cada mano y gestionar tu resistencia mientras buscas salientes sólidos. La montaña ofrece obstáculos absurdos y biomas que desafían la lógica del alpinismo tradicional en cada ascenso.",
+                "Diseñado para el <strong>multijugador cooperativo</strong>, la comunicación es vital para asegurar el equipo. PEAK convierte la frustración de las caídas compartidas en una de las experiencias más divertidas para disfrutar con amigos."
+            ],
+            "images": [
+                "games_media/peak/peak1.webp",
+                "games_media/peak/peak2.webp",
+                "games_media/peak/peak3.webp",
+                "games_media/peak/peak4.webp"
+            ],
+            "bgcolor": "rgba(154, 114, 239, 0.9)"
+        }
+    },
+    {
+    "id": "subnautica",
+    "title": "Subnautica",
+        "articleParagraphs": [
+            "Sobrevive, construye, explora, pero no mires hacia abajo.",
+            "En Subnautica, el mayor peligro no es quedarse sin oxígeno. Es lo que nada contigo."
+        ],
+        "image": "games_media/subnautica/subnautica_cover.webp",
+        "featured": true,
+        "featuredData": {
+            "title": "Bucea si te atreves",
+            "description": "El peor juego que puedes jugar si temes a lo desconocido, pero te vas a quedar con la boca abierta.",
+            "image": "games_media/subnautica/subnautica_featured.webp"
+        },
+        "platforms": ["steam", "nintendo", "xbox", "playstation"],
+        "popup": {
+            "textParagraphs": [
+            "Secuela del aclamado Subnautica ambientada en una región ártica inexplorada.",
+            "Nuevas criaturas, vehículos terrestres y una historia con voz propia que te helará la sangre."
+            ],
+            "image": "games_media/subnautica/subnautica_banner.webp"
+        },
+        "detailPage": {
+            "banner": "../games/games_media/subnautica/subnautica_banner.webp",
+            "logo": "games_media/subnautica/subnautica_logo.webp",
+            "subtitle": "La verdad se esconde bajo el hielo",
+            "video": "games_media/subnautica/subnautica_trailer.webm",
+            "textParagraphs": [
+                "<strong>Subnautica: Below Zero</strong> te lleva al Sector Zero del planeta 4546B. Como Robin Ayou, investigarás la muerte de tu hermana en una trama directa con diálogos doblados e interacciones con inteligencias alienígenas.",
+                "La supervivencia añade la <strong>hipotermia</strong>: vigila tu temperatura corporal en la superficie y explora biomas peligrosos como las Cuevas de Cristal, aprovechando la verticalidad desde glaciares hasta profundidades abisales.",
+                "Introduce el <strong>Seatruck</strong>, un submarino modular personalizable para fabricar o transportar recursos. Con una fauna fascinante y depredadores acechantes, es una experiencia más compacta y narrativa que su predecesor."
+            ],
+            "images": [
+                "games_media/subnautica/subnautica1.webp",
+                "games_media/subnautica/subnautica2.webp",
+                "games_media/subnautica/subnautica3.webp",
+                "games_media/subnautica/subnautica4.webp",
+                "games_media/subnautica/subnautica5.webp"
+            ],
+            "bgcolor": "rgba(77, 118, 159, 0.9)"
+        }
+    }
+]

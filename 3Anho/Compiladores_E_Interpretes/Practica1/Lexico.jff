@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><!--Created with JFLAP 6.4.--><structure>
+	<type>fa</type>
+	<automaton>
+		<!--The list of states.-->
+		<state id="4" name="q4">
+			<x>444.0</x>
+			<y>333.0</y>
+			<label>Identificadores</label>
+		</state>
+		<state id="5" name="q5">
+			<x>594.0</x>
+			<y>333.0</y>
+		</state>
+		<state id="7" name="q7">
+			<x>442.0</x>
+			<y>461.0</y>
+			<label>Comentarios</label>
+		</state>
+		<state id="8" name="q8">
+			<x>594.0</x>
+			<y>463.0</y>
+		</state>
+		<state id="9" name="q9">
+			<x>732.0</x>
+			<y>465.0</y>
+		</state>
+		<state id="10" name="q10">
+			<x>253.0</x>
+			<y>332.0</y>
+			<initial/>
+		</state>
+		<!--The list of transitions.-->
+		<transition>
+			<from>4</from>
+			<to>4</to>
+			<read>[a-Z 0-9]</read>
+		</transition>
+		<transition>
+			<from>4</from>
+			<to>5</to>
+			<read>Otro</read>
+		</transition>
+		<transition>
+			<from>7</from>
+			<to>8</to>
+			<read/>
+		</transition>
+		<transition>
+			<from>10</from>
+			<to>4</to>
+			<read>[a-Z _]</read>
+		</transition>
+		<transition>
+			<from>10</from>
+			<to>7</to>
+			<read>/</read>
+		</transition>
+		<transition>
+			<from>8</from>
+			<to>9</to>
+			<read>/</read>
+		</transition>
+		<transition>
+			<from>4</from>
+			<to>4</to>
+			<read>_</read>
+		</transition>
+	</automaton>
+</structure>

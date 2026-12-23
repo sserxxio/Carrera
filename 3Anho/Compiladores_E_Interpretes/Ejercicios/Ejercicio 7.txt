@@ -1,0 +1,26 @@
+<expresion> ::= <expresion> + <expr_mult> |
+		<expresion> - <expr_mult> |
+		<expr_mult>
+
+<expr_mult> ::= <expr_mult> * <expr_exp> |
+		<expr_mult> / <expr_exp> |
+		<expr_exp>
+
+<expr_exp>  ::= <valor> ^ <expr_exp> |
+		<valor>
+
+<valor>     ::= (<expresion>) |
+		id
+		
+a) 2 + (2 – 2) / 2 * (2 - 2) / (2 – 2)
+		<expr_mult> / <expr_exp>
+		<exp_m>		<valor>
+				(<expresion>)
+				(<expresion> - <expr_mult>)
+				(<expr_mult> - <expr_mult>)
+				(<expr_exp> - <expr_exp>)
+				(<valor> - <valor>)
+				(id - id)
+
+<expresion>
+⇒ if E then <sentencia> <else>

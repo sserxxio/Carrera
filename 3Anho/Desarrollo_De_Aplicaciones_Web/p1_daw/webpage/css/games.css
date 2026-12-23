@@ -1,0 +1,683 @@
+/*Estilo global*/
+@import url("styles.css");
+
+/*Quitamos margen por defecto del navegador*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*Grid vertical para el contenido*/
+main {
+    display: grid;
+    grid-template-rows: min-content min-content 1fr;  /*Minimo para carrusel y buscador, el resto para los juegos*/
+    grid-template-columns: 1fr;
+    row-gap: clamp(1rem,4vh,4rem);
+
+    width: 90vw;
+    max-width: 900px;
+    
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: clamp(1rem,5vh, 7rem);
+    margin-bottom: clamp(1rem, 5vh, 7rem);
+
+    font-size: clamp(1rem, 2vw, 1.2rem);
+}
+
+/*En pantalla grande más espacio con los bordes*/
+@media (min-width: 1024px) {
+    main {
+        width: 80vw;
+        margin-top: clamp(1rem, 15vh, 10rem);
+        margin-bottom: clamp(1rem, 15vh, 10rem);
+    }
+}
+
+/*Carrusel*/
+#carousel {
+    width: 100%;
+    aspect-ratio: 16/9;
+}
+
+/*Más margen en pantallas medio-grandes*/
+@media (min-width: 480px) {
+    #carousel-section {
+        margin-bottom: 5vh;
+    }
+}
+
+.carousel-inner {
+    height: 100%;
+    border-radius: 3vw;
+    overflow: hidden;
+}
+
+/*Controles del carrusel*/
+.carousel-control-prev,
+.carousel-control-next {
+    width: auto;
+    align-self: center;
+}
+
+/*Texto del carrusel*/
+.carousel-inner .carousel-caption{
+    display: grid;
+    grid-template-rows: min-content 1fr min-content;  /*Título y plataformas fijas, el resto el texto*/
+    grid-template-columns: 1fr;
+    row-gap: clamp(0.2rem, 0.5vh, 1rem);
+
+    right: 0;   /*Posicionamos*/
+    bottom: 0;
+    top: 40%;
+    left: 25%;
+
+    padding: clamp(0.5rem, 2vw, 1rem);
+    z-index: 3;
+}
+
+/*Reposicionamos texto en pantallas medias*/
+@media (min-width: 480px) {
+    .carousel-inner .carousel-caption{
+        top: 45%;
+        left: 35%;
+        row-gap: clamp(0.2rem, 1vh, 1rem);
+    }
+}
+
+/*Pantallas grandes*/
+@media (min-width: 1024px) {
+    .carousel-inner .carousel-caption{
+        top: 50%;
+        left: 35%;
+    }
+}
+
+/*Indicadores*/
+.carousel-indicators {
+    justify-self: center;
+    width: fit-content;
+    gap: clamp(0.2rem, 1vw,0.7rem);
+}
+
+/*Sobreesribimos los botones por defecto de bootstrap para que sean circulares*/
+.carousel-indicators button {
+    width: clamp(0.5rem, 1.2vw,0.7rem) !important;
+    height: clamp(0.5rem, 1.2vw,0.7rem) !important;
+    border-radius: 50%;
+    border-top: none;
+    border-bottom: none;
+}
+
+/*Enlace al juego -> el título*/
+.carousel-link {
+    grid-row: 1;
+    margin-right: 15%;
+    justify-self: start;
+    color: #ffffff;
+    text-decoration: none;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.carousel-link:hover {
+    opacity: 0.7;
+    transform: translateX(0.5vw);
+}
+
+.carousel-caption h5{
+    margin: 0;
+
+    text-align: left;
+    text-transform: uppercase;
+    font-family: etna;
+    line-height: normal;
+    font-size: clamp(1rem,4.5vw,3rem);
+}
+
+/*Párrafo del carrusel*/
+.carousel-caption p{
+    grid-row: 2;
+    margin: 0;
+    margin-right: 15%;
+
+    text-align: left;
+    font-family: etna;
+    line-height: normal;
+    font-size: clamp(0.8rem,2.5vw,1.5rem);
+}
+
+.carousel-item {
+    position: relative;
+    overflow: hidden
+}
+
+/*Imagen del carrusel*/
+.carousel-item img {
+    width: 100%;
+    height: 100%;
+    opacity: 0.8;
+    object-fit: cover;
+}
+
+.carousel-inner .carousel-item{
+    height: 100%;
+    border-radius: 3vw;
+    overflow: hidden;
+
+    /*Transición con escalado*/
+    transition: transform 0.4s ease, opacity 0.5s ease;
+    transform: scale(0.95);
+}
+
+.carousel-item.active {
+    transform: scale(1);
+    opacity: 1;
+}
+
+/*Gradiente por encima de la imagen, para oscurecerla*/
+.carousel-item::after {
+    content: "";
+    position: absolute; /*Que la cubra toda*/
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.7) 20%, transparent 80%);
+    z-index: 2;
+    pointer-events: none;
+}
+
+/*Plataformas en el carrusel*/
+.carousel-item div.platforms {
+    grid-row:3;
+    justify-self: end;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carousel-item .platforms {
+    justify-content: end;
+}
+
+/*Enlace de plataforma*/
+.carousel-item .platforms a {
+    display: grid;
+    place-items: center;
+    width: clamp(2rem, 6.5vw, 4rem); 
+    height: clamp(2rem, 6.5vw, 4rem);
+
+    margin: 0;
+    padding: clamp(0.2rem, 1vw, 0.6rem);
+    border-radius: 15%;
+
+    transition: transform 0.4s ease;
+}
+
+.carousel-item .platforms a:hover {
+    opacity:0.5;
+    transform: rotate(3deg) translateY(-1vw);
+}
+
+/*Todas blancas*/
+.carousel-item svg{
+    fill: #ffffff;
+}
+
+
+/*Barra de búsqueda*/
+form {
+    display: grid;  /*Grid horizontal*/
+    grid-template-columns: 1fr min-content;
+    grid-template-rows: 1fr;
+    align-items: center;
+    width: clamp(10rem,60vw,50rem);
+
+    margin-left: clamp(2rem,10%,10rem);
+    column-gap: clamp(0.5rem,2vw,1.5rem);
+}
+
+/*Menos porcentaje del vw en pantallas grandes*/
+@media (min-width: 768px) {
+    form {
+        width: clamp(10rem,40vw,50rem);
+    }
+}
+
+/*Input de texto*/
+form input[type="text"] {
+    grid-column: 1;
+    height: 1.5rem;
+    width: 100%;
+
+    border: none;
+    border-bottom: 0.25rem solid #00d4ff;   /*Que solo tenga el borde de debajo*/
+    outline: none;
+    padding: 0.2rem;
+
+    background: none;
+    font-size: 1rem;
+    transition: transform 0.2s ease;
+}
+
+
+form input:hover, form input:focus {
+    border-color:#00d7cf;
+}
+
+/*Botón de búsqueda*/
+form button {
+    grid-column: 2;
+    display: grid;
+    place-items: center;
+    height: clamp(2.5rem,8vw,3.5rem);
+    width: clamp(2.5rem,8vw,3.5rem);
+
+    border: none;
+    background: none;
+}
+
+form button svg{
+    fill: #00d4ff;
+    transition: transform 0.2s ease;
+}
+
+form button:hover svg {
+    fill:#00d7cf;
+    transform: scale(1.10);
+}
+
+/*Juegos*/
+#games {
+    width: 95%;
+    margin:auto;
+    display: grid;
+    justify-items: center;
+    grid-template-columns: 1fr;
+    row-gap: clamp(2rem,4vw,4rem);
+}
+
+/*Artículo*/
+#games article {
+    display: grid;
+    grid-template-rows: min-content 1fr min-content;
+    column-gap: clamp(0.5rem,2vw,1rem);
+    row-gap: clamp(0.2rem,0.5vh,4rem);
+
+    position: relative;
+    min-height: 180px;
+    aspect-ratio: 16/9;
+    width: 100%;
+   
+    opacity: 0;
+    border-radius: clamp(1rem,3vw,2rem);
+    padding: clamp(0.75rem,5%,2rem);
+
+    overflow: hidden;
+    background-color: rgba(84, 191, 234, 0.3);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+/*Cambiamos el aspect-ratio para pantallas más grandes*/
+@media (min-width: 480px) {
+    #games article {
+        aspect-ratio: 2.2/1;
+        row-gap: clamp(0.5rem,1vh,2rem);
+    }
+}
+
+/*Diferentes tamaños de columnas y posiciones iniciales para izq y dcha*/
+#games article.game-left {
+    grid-template-columns: 2fr 2.5fr;
+    transform: translateX(-150vw);
+}
+
+#games article.game-right {
+    grid-template-columns: 2.5fr 2fr;
+    transform: translateX(150vw);
+}
+
+/*Menos diferencia de columnas con pantallas grandes*/
+@media (min-width: 1024px) {
+    #games article.game-left {
+        grid-template-columns: 1fr 1.2fr;
+    }
+
+    #games article.game-right {
+        grid-template-columns: 1.2fr 1fr;
+    }
+}
+
+/*Cuando se muestre que vaya a su posición final*/
+#games article.visible {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/*Escalado al pasar ratón por encima*/
+#games article.game-left.visible:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+#games article.game-right.visible:hover {
+    opacity: 0.8;
+    transform: scale(1.05);
+}
+
+/*Imagen juego*/
+article img.game-img {
+    grid-column: 1;
+    grid-row: 1/4;  /*Filas 1-3*/
+    aspect-ratio: 1/1;  /*Cuadrado siempre*/
+    align-self: center;
+
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+    max-width: 100%;
+    max-height: 100%;
+
+    border-radius: 1vw;
+    object-fit: cover;
+}
+
+/*En los de la derecha la columna 2*/
+article.game-right img.game-img  {
+    grid-column: 2;
+}
+
+/*Info juego*/
+article h2 {
+    grid-row:1;
+    grid-column: 2;
+    margin: 0;
+    font-size: clamp(1rem,4vw,3rem);
+}
+
+article .article-text {
+    grid-row:2;
+    grid-column: 2;
+}
+
+/*Columnas opuestas para la derecha*/
+article.game-right h2  {
+    grid-column: 1;
+}
+
+article.game-right .article-text  {
+    grid-column: 1;
+}
+
+/*Párrafos*/
+article div.article-text p {
+    margin: 0;
+    opacity:0.6;
+    font-size: clamp(0.8rem,2.5vw,1.5rem);
+    font-family: etna;
+    line-height: normal;
+}
+
+@media (min-width: 1024px) {
+    article p {
+        font-size: clamp(1rem,2.5vw,1.5rem);
+    }
+}
+
+/*Plataformas*/
+article div.platforms {
+    grid-row:3;
+    align-self: end;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    column-gap: 0.5vw;
+    width: 100%;
+
+    z-index: 3;
+}
+
+/*Derecha cambian*/
+article.game-right .platforms {
+    justify-content: start;
+}
+
+/*Enlace*/
+article .platforms a {
+    display: grid;
+    place-items: center;
+    pointer-events: auto;
+
+    width: clamp(2rem, 6.5vw, 4rem); 
+    height: clamp(2rem, 6.5vw, 4rem);
+    padding: clamp(0.2rem, 1vw, 0.4rem);
+    border-radius: 15%;
+
+    background-color: #FFFFFF;
+    transition: transform 0.4s ease;
+}
+
+/*Imagen*/
+article .platforms a svg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+article .platforms a:hover {
+    opacity:0.5;
+    transform: rotate(3deg) translateY(-1vw);
+}
+
+/*Cada una de su color*/
+article .platforms a.xbox svg{
+    fill: #0e7a0d;
+}
+
+article .platforms a.nintendo svg{
+    fill: #E60012;
+}
+
+article .platforms a.playstation svg{
+    fill: #003087;
+}
+
+
+/*Overlay (fondo borroso)*/
+.overlay{
+  display:grid;
+  place-items: center;
+
+  /*Fijo cubriendo la pantalla*/
+  position:fixed;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+
+  backdrop-filter: blur(6px);
+  background: rgba(0,0,0,0.3);
+
+  opacity:0;
+  pointer-events:none;  /*Por defecto que no le afecte el pointer
+  transition:opacity .4s;
+
+  z-index: 10;  /*Aseguramos encima de todo*/ 
+}
+
+/*Popup*/
+.popup {
+    /*Normal layout vertical*/
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto;
+    row-gap: clamp(0.5rem,1vw,2rem);
+
+    width: 90%;
+    max-width: 1200px;
+    height: 50%;
+
+    padding: clamp(1rem, 3vw, 5rem);
+    padding-top: clamp(2rem, 5vw, 5rem); 
+    border-radius: 2vw;
+    
+    position: relative;
+    z-index: 20;    /*Arriba de todo lo anterior*/
+    overflow: hidden;
+
+    background: rgb(204, 220, 225);
+    transform: translateY(100vh); 
+    transition: transform 0.5s ease;
+}
+
+/*Imagen del popup*/
+.popup-img{
+  grid-row: 1;
+  grid-column: 1;
+  align-self: center;
+
+  width: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  min-height: 0;
+  
+  border-radius: 2vw;
+  object-fit: cover;
+}
+
+/*Info del popup`*/
+.popup-info{
+    display: grid;  /*Título, texto (lo que sobre) y botón de ver más*/
+    grid-template-rows: min-content 1fr min-content;
+    grid-template-columns: 1fr;
+    grid-row: 2;
+    grid-column: 1;
+    
+    text-align: left;
+}
+
+@media (min-width: 480px) {
+    .popup {
+        height: 60%;
+    }
+}
+
+@media (min-width: 768px) {
+    .popup {
+        width: 70%;
+        height: 70%;
+    }
+}
+
+/*Con tamaño grande pasa a layout con imagen y texto en horizontal*/
+@media (min-width: 1024px) {
+    .popup {
+        grid-template-rows: 1fr;
+        grid-template-columns: 2fr 1fr;
+        column-gap: clamp(1rem,3vw,2rem);
+
+        height: 70%;
+        width: 70%;
+    }
+
+    .popup-info{
+        grid-column: 2;
+        grid-row: 1;
+    }
+    
+}
+
+/*Botón de cerrar*/
+.cerrar-popup{
+  position: absolute;
+  top: 0;
+  right: clamp(0.5rem, 2vw, 2rem);
+
+  border: none;
+  border-radius: 50%;
+
+  z-index: 30;  /*Aseguramos arriba de todo*/
+
+  font-size: clamp(1.5rem,3vw,2.5rem);
+  background: none;
+  transition: transform 0.3s;
+}
+
+.cerrar-popup:hover{
+    color: #ff0000;
+    transform: scale(1.2);
+}
+
+/*Título*/
+.popup-info h2{
+    grid-row: 1;
+    margin: 0;
+    font-family: etna;
+    font-size: clamp(1.2rem,4vw,2rem);
+}
+
+/*Párrafos*/
+.popup-info p{
+    grid-row: 2;
+    margin: 0;
+    font-size: clamp(1rem,2vw,1.2rem);
+    font-family: etna;
+    line-height: normal;
+}
+
+/*Ver más*/
+.popup-info .see-more {
+    grid-row: 3;
+    justify-self: end;
+    position: relative;
+    display: inline-block;
+
+    color: black;
+    font-weight: bold;
+    font-size: clamp(1rem,2vw,1.2rem);
+    opacity: 0.6;
+    text-decoration: none;
+    text-align: right;
+    transition: opacity 0.3s;
+}
+
+/*Dibuja línea debajo*/
+.popup-info .see-more::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.1rem;
+    width: 0;
+    height: 2px;
+
+    background-color: black;
+    transition: width 0.3s ease;
+}
+
+.popup-info .see-more:hover {
+    opacity: 1;
+}
+
+.popup-info .see-more:hover::after {
+    width: 100%;
+}
+
+/*Estado activo*/
+.overlay.activo{
+  opacity:1;
+  pointer-events:auto; /*Activa cursor en popup*/
+}
+
+/*Activo va a su posición real*/
+.overlay.activo .popup{
+  transform:translateY(0);
+}
+
+/*Animación salida hacia arriba*/
+.popup.saliendo {
+    transform: translateY(-120%);
+}
+
+/*Cursor pointer en los elementos que abren el popup*/
+.popup-trigger{
+    cursor:pointer;
+}

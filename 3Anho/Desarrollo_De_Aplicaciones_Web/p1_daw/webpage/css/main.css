@@ -1,0 +1,277 @@
+/* ESTILO GLOBAL */
+
+@import url("styles.css");
+
+/* TITULO */
+
+header.main {
+  position: relative;
+  background-image: url("../main/main_media/Videojuegos.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: clamp(33svh, 100vw, 90svh);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  filter: drop-shadow(0 0.5rem 1.25rem rgba(0,0,0,0.5));
+}
+
+@media (min-width: 480px) {
+  header.main {
+    min-height: clamp(33svh, 70vw, 90svh);
+  }
+}
+
+h1.main {
+  text-transform: uppercase;
+  font-family: etna;
+  color: #10002b;
+  text-align: center;
+  font-size: clamp(3rem, 8vw, 6.25rem);
+  margin-bottom: 0;
+  margin-top: 3%;
+  z-index: 1;
+}
+
+p.subtitulo {
+  text-transform: lowercase;
+  color: #10002b;
+  font-family: etna;
+  text-align: center;
+  margin-top: -2%;
+  font-size: clamp(1.5rem, 4vw, 3.125rem);
+  z-index: 1;
+}
+
+header.main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255,0.4);
+	  z-index: 0;
+}
+
+
+/* GENERAL SECCIONES */
+
+h2 {
+  text-transform: uppercase;
+  font-family: etna;
+  color: rgb(16, 0, 43);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+h2 a {
+    text-decoration: none;
+    color: rgb(16, 0, 43);
+}
+h2 a:hover{
+    color: rgb(34, 11, 73);
+}
+
+.contenedor {
+  height: clamp(1rem, 30vw, 70svh);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(2rem, 8vw, 12rem);
+}
+
+.contenedor a {
+  width: 100%;
+  max-width: 43.75rem; /* 700px */
+}
+
+.contenedor .derecha {
+    text-align: right;
+}
+
+img.main {
+  width: 100%;
+  height: auto;
+  border-radius: 0.9375rem; /* 15px */
+  box-shadow: 0 0.25rem 0.625rem rgba(0,0,0,0.3);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+img.main:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+@media (max-width: 1000px) {
+  .contenedor{
+    flex-direction: column;
+    margin-top: 100rem;
+  }
+}
+
+/* SECCION DE NOTICIAS */
+
+.noticiasBack{
+    display: flex;
+    flex-direction: column;
+    margin-top: 0px;
+    min-height: clamp(1svh, 5vw, 1svh);
+    
+    background-color: #7ad3f5;
+    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.2));
+}
+h2.noticias {
+  margin-top: 2rem;
+  text-align: center;
+  font-weight: lighter;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+}
+h2.noticias a {
+    font-weight: lighter;
+    color: rgb(255, 255, 255)
+}
+h2.noticias a:hover{
+    color: rgb(220, 227, 230)
+}
+
+.carruselLinea {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  min-height: clamp(1svh, 5vw, 1svh);
+  
+  gap: 1.25rem;
+  width: 100%;
+  margin-bottom: 3rem;
+}
+.carousel-control-prev,
+.carousel-control-next {
+  top: 50%;
+  transform: translateY(-50%);
+}
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: #6892d6;
+  border-radius: 50%;
+  width: 3rem;
+  height: 3rem;
+  background-size: 60%;
+}
+.card {
+    width: clamp(5em, 30vw, 18rem);
+    height: clamp(14rem, 30vw, 22rem);
+
+    border-radius: 0.9375rem;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    background-color: #6892d6;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 0.625rem;
+    margin-top: 1rem;
+    
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card .titulo {
+  font-size: clamp(1rem, 3.25vw, 1.25rem);
+  margin: 0;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+.card .desc {
+  font-size: clamp(0.4rem, 3.25vw, 1rem);
+  color: rgb(255, 255, 255);
+}
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: inline-block;
+}
+.card-link:hover .card {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+.card img {
+    width: 100%;
+    height: 50%;
+    border-radius: 10px 10px 10px 10px;
+}
+
+/* JUEGOS */
+
+h2.juegos {
+  font-size: clamp(2rem, 6vw, 4.375rem);
+  width: 12.5rem;
+  margin-right: clamp(2rem, 6vw, 9rem);
+}
+
+.juegosBack {
+  margin-top: 9.375rem;
+}
+
+@media (max-width: 1000px) {
+  .juegosBack {
+    margin-bottom: 16.375rem;
+  }
+  h2.juegos{
+    margin-top: 6.375rem;
+  }
+}
+
+h2.juegos a {
+    color: rgb(65, 105, 201);
+}
+
+h2.juegos a:hover{
+    color: rgb(119, 153, 231);
+}
+
+
+/* EQUIPOS */
+
+h2.equipo {
+  font-size: clamp(2.5rem, 6vw, 4.375rem);
+  text-align: center;
+}
+
+p.equipo {
+  margin-top: 1rem;
+  font-size: 1.5rem;
+  width: 20.625rem;
+  text-align: center;
+	color: #ac9cdc;
+}
+h2.equipo a {
+    color: rgb(255, 255, 255)
+}
+h2.equipo a:hover{
+    color: rgb(195, 213, 255)
+}
+
+.equipoBack{
+    margin-bottom: 0px;
+    background-image: url("../main/main_media/EquipoBackground.png");
+    
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 100%;
+
+    height: clamp(70svh, 90vw, 110svh);
+    filter: drop-shadow(0 8px 20px rgba(0,0,0,0.3));
+    margin-top: 6.25rem;
+    background-size: cover;
+}
+
+@media (max-width: 1000px) {
+  .equipoBack {
+    margin-top: 20.375rem;
+  }
+  h2.equipo{
+    margin-bottom: 5.375rem;
+  }
+  .equipoBack img.main{
+    margin-top: 10rem;
+  }
+  p.equipo{
+    display: none;
+  }
+}

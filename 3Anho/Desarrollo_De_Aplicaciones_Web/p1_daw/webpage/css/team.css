@@ -1,0 +1,453 @@
+/* ESTILO PÁGINA DE EQUIPO */
+
+@import url("styles.css");
+
+/* HEADER CELTEAM */
+
+header.team-header {
+  position: relative;
+  background-image: url("../team/team_media/placeholder.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  width: 100%;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 15rem 15% 5rem 15%; /* Top padding extra para el navbar */
+  margin-bottom: 5rem;
+  box-sizing: border-box;
+}
+
+header.team-header::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255, 0.7); /* Baja opacidad en la imagen */
+    z-index: 0;
+}
+
+header.team-header h1 {
+  font-family: etna;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(2rem, 7vw, 5rem);
+  margin-bottom: 1rem;
+  margin-top: -8rem;
+  z-index: 1;
+  position: relative;
+}
+
+header.team-header p {
+  color: #ffffff;
+  font-family: etna;
+  text-align: center;
+  font-size: clamp(0.8rem, 2.3vw, 1.6rem);
+  line-height: 1.2;
+  max-width: 850px;
+  margin: 0 auto;
+  z-index: 1;
+  position: relative;
+}
+/* SECCIONES FILOSOFÍA Y OBJETIVOS */
+
+#Filosofía {
+  padding: 0.2rem 10%;
+  margin: 0.5rem 0;
+}
+
+#Objetivos {
+    padding: 0.2rem 10%;
+    margin: 0.5rem 0;
+    margin-bottom: 2rem;
+}
+
+#Filosofía table, #Objetivos table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+#Filosofía td, #Objetivos td {
+  vertical-align: middle;
+  padding: 1.5rem;
+}
+
+#Filosofía img, #Objetivos img {
+  width: 100%;
+  max-width: 400px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+#Filosofía h2, #Objetivos h2 {
+  font-family: etna;
+  color: #10002b;
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+}
+
+#Filosofía p, #Objetivos p {
+  font-family: etna;
+  color: #10002b;
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  line-height: 1.2;
+  max-width: 600px;
+  opacity: 0.55;
+}
+
+/* SECCIÓN MIEMBROS - CARDS */
+
+#Miembros {
+  padding: 1rem 10% 3rem 10%;
+  margin: 0;
+}
+
+.team-cards {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 2rem;
+  flex-wrap: nowrap;
+}
+
+.member-slot {
+  position: relative;
+  width: 100%;
+  max-width: 280px;
+  min-height: 450px;
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+}
+
+.member-card {
+  background-color: #C1E8F2;
+  border-radius: 20px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  padding: 2rem 1.5rem 3.5rem 1.5rem;
+  width: 100%;
+  max-width: 280px;
+  min-height: 450px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  cursor: pointer;
+  z-index: 10;
+  user-select: none;
+}
+
+.easter-toggle {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 5px solid #000000;
+  background-color: #85D8CB;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  margin: 0;
+  box-shadow: 0 0 0 0 rgba(104, 146, 214, 0.45);
+  cursor: pointer;
+  transition: background-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+}
+
+.easter-toggle.is-on {
+  background-color: #6892D6;
+  box-shadow: 0 0 0 8px rgba(104, 146, 214, 0.25);
+}
+
+.easter-toggle:active {
+  transform: translate(-50%, -50%) scale(0.95);
+}
+
+.member-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  margin: 0 auto 1.5rem auto;
+  display: block;
+}
+
+.member-card h3 {
+  font-family: etna;
+  color: #000000;
+  text-align: center;
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin: 0 0 0.5rem 0;
+  text-transform: uppercase;
+}
+
+.member-card .role {
+  font-family: etna;
+  color: #000000;
+  text-align: center;
+  font-size: clamp(1rem, 2vw, 1.4rem);
+  margin: 0 0 1.5rem 0;
+  opacity: 0.6;
+}
+
+.member-card .description {
+  font-family: etna;
+  color: #000000;
+  text-align: left;
+  font-size: clamp(0.9rem, 1.8vw, 1.2rem);
+  line-height: 1.4;
+  margin: 0 0 2.5rem 0;
+  flex-grow: 1;
+}
+
+.member-card .social-links {
+  position: absolute;
+  bottom: 0.1rem;
+  right: 2rem;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.member-card .social-links a {
+  display: inline-block;
+  transition: transform 0.2s ease;
+}
+
+.member-card .social-links a img {
+  width: 35px;
+  height: 35px;
+}
+
+.member-card .social-links a:hover {
+  transform: scale(1.1);
+}
+
+.dragging {
+  box-shadow: none;
+  z-index: 11;
+  background-color: orange;
+  cursor: grabbing;
+}
+/* SECCIÓN HISTORIA - TIMELINE INTERACTIVA */
+
+#Historia {
+  width: 100%;
+  background-color: #6892D6;
+  padding: 4rem 0;
+  margin: 4rem 0 0 0;
+  position: relative;
+  overflow: hidden;
+}
+
+#Historia h2 {
+  font-family: etna;
+  color: #ffffff;
+  text-align: center;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  margin: 0 0 4rem 0;
+  text-transform: uppercase;
+}
+
+/* Ocultar radio buttons */
+.timeline-radio {
+  display: none;
+}
+
+/* Contenedor - clips lo que sale de pantalla, sin scroll */
+.timeline-container {
+  width: 100%;
+  overflow: hidden;
+  padding: 3rem 0;
+  position: relative;
+}
+
+/* Track como lienzo de posicionamiento absoluto */
+.timeline-track {
+  position: relative;
+  width: 100%;
+  height: 220px;
+}
+
+/* Línea: nace en event1 (left dinámico) y se extiende a la derecha sin límite */
+.timeline-line {
+  position: absolute;
+  top: 50%;
+  right: -100vw;
+  height: 4px;
+  background-color: #ffffff;
+  transform: translateY(-50%);
+  z-index: 1;
+  transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Cada evento se centra sobre su punto `left` y transiciona suavemente */
+.timeline-event {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%) translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  cursor: pointer;
+  z-index: 2;
+  transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.timeline-event img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #ffffff;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.timeline-event:hover img {
+  transform: scale(1.15);
+}
+
+.event-date {
+  font-family: etna;
+  color: #ffffff;
+  font-size: 1rem;
+  margin-top: 1rem;
+  text-align: center;
+  white-space: nowrap;
+  opacity: 0.6;
+}
+
+/* Títulos de eventos */
+.timeline-titles {
+  position: relative;
+  width: 100%;
+  height: 4rem;
+  margin-top: 3rem;
+}
+
+.event-title {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: etna;
+  color: #ffffff;
+  font-size: clamp(1.5rem, 3vw, 2.5rem);
+  text-align: center;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s ease;
+  max-width: 90%;
+}
+
+/* Estados cuando un evento está seleccionado */
+#event1:checked ~ .timeline-container .timeline-event[data-event="1"] img,
+#event2:checked ~ .timeline-container .timeline-event[data-event="2"] img,
+#event3:checked ~ .timeline-container .timeline-event[data-event="3"] img,
+#event4:checked ~ .timeline-container .timeline-event[data-event="4"] img,
+#event5:checked ~ .timeline-container .timeline-event[data-event="5"] img,
+#event6:checked ~ .timeline-container .timeline-event[data-event="6"] img {
+  width: 170px;
+  height: 170px;
+  border-width: 5px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+
+/* Mostrar título correspondiente */
+#event1:checked ~ .timeline-titles .event-title[data-title="1"],
+#event2:checked ~ .timeline-titles .event-title[data-title="2"],
+#event3:checked ~ .timeline-titles .event-title[data-title="3"],
+#event4:checked ~ .timeline-titles .event-title[data-title="4"],
+#event5:checked ~ .timeline-titles .event-title[data-title="5"],
+#event6:checked ~ .timeline-titles .event-title[data-title="6"] {
+  opacity: 1;
+}
+
+/* Reposicionamiento de los eventos de la timeline
+   Fórmula: left = calc(50% + (var(--index) - var(--selected)) * 15rem)
+   - --index  se define inline en cada elemento HTML (style="--index: N")
+   - --selected se define aquí según el radio marcado (N líneas para N eventos)
+   Para añadir un nuevo evento: 1 radio en HTML + 1 línea aquí + 1 label con --index
+*/
+
+/* Valor por defecto (event1 seleccionado al cargar) */
+.timeline-container { --selected: 1; }
+
+/* Una línea por evento: actualiza --selected en el contenedor */
+#event1:checked ~ .timeline-container { --selected: 1; }
+#event2:checked ~ .timeline-container { --selected: 2; }
+#event3:checked ~ .timeline-container { --selected: 3; }
+#event4:checked ~ .timeline-container { --selected: 4; }
+#event5:checked ~ .timeline-container { --selected: 5; }
+#event6:checked ~ .timeline-container { --selected: 6; }
+
+/* Regla universal de posición — funciona para cualquier número de eventos */
+.timeline-event,
+.timeline-coming-soon {
+  left: calc(50% + (var(--index) - var(--selected)) * 15rem);
+}
+
+/* La línea nace siempre en event1 (índice 1) y va infinitamente a la derecha */
+.timeline-line {
+  left: calc(50% + (1 - var(--selected)) * 15rem);
+}
+
+/* Próximamente: mismo sistema de posicionamiento absoluto que los eventos */
+.timeline-coming-soon {
+  position: absolute;
+  top: auto;
+  bottom: calc(50% + 0.8rem);
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  z-index: 2;
+  transition: left 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.timeline-coming-soon span {
+  font-family: etna;
+  color: #ffffff;
+  font-size: 2rem;
+  opacity: 0.5;
+  white-space: nowrap;
+}
+
+@media (max-width: 768px) {
+  #Filosofía td:first-child,
+  #Objetivos td:last-child,
+  #Filosofía img,
+  #Objetivos img {
+    display: none;
+  }
+
+  #Filosofía td,
+  #Objetivos td {
+    display: block;
+    width: 100%;
+    padding: 0;
+  }
+
+  #Filosofía p,
+  #Objetivos p {
+    max-width: 100%;
+  }
+
+  .team-cards {
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .member-slot,
+  .member-card {
+    max-width: 100%;
+    min-height: auto;
+  }
+}
+
+

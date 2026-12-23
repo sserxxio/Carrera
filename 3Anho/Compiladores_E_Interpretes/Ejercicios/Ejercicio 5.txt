@@ -1,0 +1,25 @@
+Tabla de Símbolos:
+
+Punto (1)
+Lexema		Tipo		Nivel		Bloque
+- PALABRAS RESERVADAS -
+uno		program		1		1
+dos		integer		2
+tres		integer		2
+cinco		procedure	2		2
+uno		real		3
+dos		real		3
+cuatro		procedure	3		3
+uno		real		4
+dos		real		4
+
+
+Punto (2)
+Lexema		Tipo		Nivel		Bloque
+- PALABRAS RESERVADAS -
+uno		program		1		1
+dos		integer		2
+tres		integer		2
+cuatro		procedure	2		2
+uno		char		3
+dos		char		3

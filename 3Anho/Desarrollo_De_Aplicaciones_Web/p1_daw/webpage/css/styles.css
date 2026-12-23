@@ -1,0 +1,270 @@
+/* FUENTES */
+
+@font-face {
+    font-family: etna;
+    src: url(fonts/etna-free-font.otf);
+}
+@font-face {
+    font-family: inter;
+    src: url(fonts/Inter-VariableFont.ttf);
+}
+
+/* BODY */
+
+html {
+  font-size: 100%;
+  font-family: etna;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(232, 242, 245);
+    font-family: etna, sans-serif;
+    font-size: 1.375rem; /* 22px */
+    overflow-x: hidden;
+}
+
+/* TITULO */
+
+h1.main {
+  text-transform: uppercase;
+  font-family: etna;
+  color: #10002b;
+  text-align: center;
+  font-size: clamp(3rem, 8vw, 6.25rem); /* 48px → 100px */
+  margin-bottom: 0;
+  z-index: 1;
+}
+
+p.subtitulo {
+  text-transform: lowercase;
+  color: #10002b;
+  font-family: etna;
+  text-align: center;
+  margin-top: -2%;
+  font-size: clamp(1.5rem, 4vw, 3.125rem); /* 24px → 50px */
+  z-index: 1;
+}
+
+header.main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-color: rgba(255, 255, 255,0.4);
+	z-index: 0;
+}
+
+a {
+    cursor: pointer;
+}
+
+/* GENERAL SECCIONES */
+
+h2 {
+  text-transform: uppercase;
+  font-family: etna;
+  color: rgb(16, 0, 43);
+  font-size: clamp(1.8rem, 4vw, 2.5rem);
+}
+h2 a {
+    text-decoration: none;
+    color: rgb(16, 0, 43);
+}
+h2 a:hover{
+    color: rgb(34, 11, 73);
+}
+
+/* NAVBAR */
+
+.navbar * {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    line-height: normal;
+}
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #54bfea;
+    font-family: etna;
+    font-weight: lighter;
+    padding: 0.5rem 0;
+}
+.nav-links { /* Links del centro */
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: clamp(0.01rem, 2vw, 10vw)
+}
+.nav-links a {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    margin: 0 15px;
+    font-size: clamp(1rem, 1rem, 1.125rem);
+    text-transform: uppercase;
+}
+.nav-links a::after { /* Línea animacion */
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.2rem;
+    width: 0;
+    height: 2px;
+    background-color: #ffffff;
+    transition: width 0.3s ease;
+}
+.nav-links a:hover::after {
+    width: 100%;
+}
+.nav-logo { /* Logo navbar */
+    margin-left: 20px;
+}
+
+.nav-logo img {
+    width: clamp(2rem, 2.4vw, 7rem);
+    height: auto;
+}
+
+.nav-social { /* Redes sociales navbar */
+    display: flex;
+    gap: clamp(1rem, 1vw, 2rem);
+    margin-right: 1%;
+    margin-bottom: 0.5%;
+    margin-top: 0.3%;
+}
+
+.nav-social img {
+    width: clamp(1.5rem, 2vw, 2rem);
+    height: auto;
+    filter: brightness(0) invert(1); /*redes sociales blancas*/
+}
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-wrap: wrap; /* permite dos filas */
+        justify-content: space-between;
+    }
+
+    .nav-links {
+        position: static; /* quitamos absolute */
+        transform: none;
+        order: 2; /* se coloca a la derecha en la primera fila */
+        margin-right: 10px;
+    }
+
+    .nav-logo {
+        order: 1;
+    }
+
+    .nav-social {
+        order: 3;
+        width: 100%; /* ocupa toda la fila */
+        justify-content: center; /* centrado */
+        margin-top: 0.5rem;
+        gap: clamp(5rem, 1vw, 2rem);
+    }
+}
+
+/* FOOTER */
+
+footer * {
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+    line-height: normal;
+}
+
+footer {
+    margin: 0;
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    text-align: center;
+    z-index: 1000;
+
+    gap: clamp(1.5rem, 6vw, 10rem);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+footer .colD {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    gap: 0.2rem;
+    
+    margin: 1.5rem 0;
+    flex: 0 0 auto;
+}
+
+footer .colI {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    gap: 1.5rem;
+    
+    margin: 1.5rem 0;
+    flex: 0 0 auto;
+}
+
+footer .col {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    gap: 0.5rem;
+    
+    margin: 1.5rem 0;
+    flex: 0 0 auto;
+}
+
+footer .middle {
+    display: flex;
+    align-self: center;
+    text-decoration: none;
+    font-family: etna;
+    color: rgb(16, 0, 43);
+    font-size: clamp(2.5rem, 6vw, 3.75rem);
+}
+
+footer a {
+    color: rgb(16, 0, 43);
+    font-family: inter;
+    font-size: clamp(0.2rem, 2vw, 1.1rem);
+}
+
+footer a.big {
+    font-family: etna;
+    text-decoration: none;
+    font-size: clamp(1rem, 5vw, 2.8rem);
+    color: rgb(16, 0, 43);
+}
+
+footer img {
+    width: clamp(0.1rem, 5vw, 2.3rem);
+    height: auto;
+    margin: clamp(0.2rem, 1vw, 2.8rem) clamp(0.1rem, 1vw, 0.8rem);
+}
+
+footer a:hover {
+    color: rgb(63, 34, 114);
+}

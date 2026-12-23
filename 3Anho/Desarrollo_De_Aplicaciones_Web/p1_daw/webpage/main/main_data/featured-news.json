@@ -1,0 +1,109 @@
+{
+  "items": [
+    {
+      "title": "Nuevo DLC Party Jam Jam Jam",
+      "desc": "Mas modos cooperativos y retos semanales.",
+      "link": "news-blogs/news-blogs_entries/2026-03-04-party-jam-jam-jam.html",
+      "image": "news-blogs/news-blogs_media/image2.png",
+      "alt": "Party Jam Jam Jam"
+    },
+    {
+      "title": "Daughter Earth supera el millon de jugadores",
+      "desc": "La comunidad impulsa el mejor arranque del estudio.",
+      "link": "news-blogs/news-blogs_entries/2026-03-01-million-jugadores.html",
+      "image": "main/main_media/DaughterEarth.jpeg",
+      "alt": "Daughter Earth"
+    },
+    {
+      "title": "Mamooth: El Mundo Anti-Negativo",
+      "desc": "Un nuevo universo con fisicas alteradas y mas misiones.",
+      "link": "news-blogs/news-blogs_entries/2026-02-24-mamooth-anti-negativo.html",
+      "image": "news-blogs/news-blogs_media/imagen1.png",
+      "alt": "Mamooth"
+    },
+    {
+      "title": "Actualizacion 1.2 de TempusQubit",
+      "desc": "Modo contrarreloj y mejoras de rendimiento.",
+      "link": "news-blogs/news-blogs_entries/2026-02-22-tempusqubit-1-2.html",
+      "image": "main/main_media/Videojuegos.jpg",
+      "alt": "TempusQubit"
+    },
+    {
+      "title": "Arte sonoro en Celtaiga",
+      "desc": "Como construimos atmosferas que cuentan historias.",
+      "link": "news-blogs/news-blogs_entries/2026-02-15-arte-sonoro.html",
+      "image": "main/main_media/Cafe.jpeg",
+      "alt": "Arte sonoro"
+    },
+    {
+      "title": "Detras del desarrollo de Party Jam",
+      "desc": "El proceso creativo y tecnico del equipo.",
+      "link": "news-blogs/news-blogs_entries/2026-03-03-detras-party-jam.html",
+      "image": "news-blogs/news-blogs_media/image2.png",
+      "alt": "Detras de Party Jam"
+    },
+    {
+      "title": "Diario de Desarrollo de Serxio 67",
+      "desc": "Notas de sprint, decisiones y aprendizaje semanal.",
+      "link": "news-blogs/news-blogs_entries/2026-02-28-diario-serxio.html",
+      "image": "main/main_media/Cafe.jpeg",
+      "alt": "Diario de desarrollo"
+    },
+    {
+      "title": "Del boceto a la pantalla",
+      "desc": "De la idea visual al entorno jugable final.",
+      "link": "news-blogs/news-blogs_entries/2026-02-26-boceto-a-pantalla.html",
+      "image": "main/main_media/Videojuegos.jpg",
+      "alt": "Arte conceptual"
+    },
+    {
+      "title": "Como disenamos niveles divertidos",
+      "desc": "Reto, ritmo y aprendizaje progresivo.",
+      "link": "news-blogs/news-blogs_entries/2026-02-20-diseno-de-niveles.html",
+      "image": "main/main_media/NuestrosJuegos.jpeg",
+      "alt": "Diseno de niveles"
+    },
+    {
+      "title": "Evento de comunidad de Party Jam",
+      "desc": "Desafios diarios y recompensas cosmeticas.",
+      "link": "news-blogs/news-blogs_entries/2026-02-18-evento-party-jam.html",
+      "image": "main/main_media/Equipo.jpeg",
+      "alt": "Evento Party Jam"
+    },
+    {
+      "title": "Hotfix de estabilidad para Daughter Earth en PC",
+      "desc": "Correcciones de cierres y sincronizacion online.",
+      "link": "news-blogs/news-blogs_entries/2026-02-12-hotfix-daughter-earth.html",
+      "image": "main/main_media/DaughterEarth.jpeg",
+      "alt": "Hotfix Daughter Earth"
+    },
+    {
+      "title": "FAQ tecnica de invierno",
+      "desc": "Respuestas sobre rendimiento y soporte.",
+      "link": "news-blogs/news-blogs_entries/2026-02-10-faq-tecnica-invierno.html",
+      "image": "main/main_media/Cafe.jpeg",
+      "alt": "FAQ tecnica"
+    },
+    {
+      "title": "Celtaiga en Indie Dev Iberia 2026",
+      "desc": "Demos, charlas y actividades de comunidad.",
+      "link": "news-blogs/news-blogs_entries/2026-02-07-indie-dev-iberia.html",
+      "image": "news-blogs/news-blogs_media/imagen1.png",
+      "alt": "Indie Dev Iberia"
+    },
+    {
+      "title": "Evento de comunidad de Party Jam",
+      "desc": "Desafios diarios y recompensas cosmeticas.",
+      "link": "news-blogs/news-blogs_entries/2026-02-18-evento-party-jam.html",
+      "image": "main/main_media/Equipo.jpeg",
+      "alt": "Evento Party Jam"
+    },
+    {
+      "title": "Hotfix de estabilidad para Daughter Earth en PC",
+      "desc": "Correcciones de cierres y sincronizacion online.",
+      "link": "news-blogs/news-blogs_entries/2026-02-12-hotfix-daughter-earth.html",
+      "image": "main/main_media/DaughterEarth.jpeg",
+      "alt": "Hotfix Daughter Earth"
+    }
+  ]
+}

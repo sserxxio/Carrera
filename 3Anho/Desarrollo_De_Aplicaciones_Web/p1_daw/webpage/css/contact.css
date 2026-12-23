@@ -1,0 +1,204 @@
+/* ESTILO GLOBAL */
+
+@import url("styles.css");
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    font-size: clamp(3rem, 7vw, 5rem);
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(0.5rem,5vh,2rem);
+    width: 85vw;
+    max-width: 900px;
+    
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: clamp(1rem, 16vh, 7rem);
+    margin-bottom: clamp(1rem, 7vh, 7rem);
+
+    font-size: clamp(0.5rem, 3vw, 2rem);
+}
+
+/*Escalado para pantalla grande*/
+@media (min-width: 480px) {
+    section {
+        width: 70vw;
+        margin-top: clamp(1rem, 15vh, 7rem);
+        margin-bottom: clamp(1rem, 10vh, 7rem);
+        gap: clamp(1rem,8vh,4rem);
+    }
+}
+
+header h1 {
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/*Formulario*/
+#form-div {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: clamp(0.5rem,3vh,2rem);
+}
+
+@media (min-width: 1024px) {
+    #form-div {
+        gap: clamp(1rem,5vh,4rem);
+    }
+}
+
+/*Parte de rellenar*/
+#fill-form {
+    display: flex;
+    flex-direction: column;
+    gap: clamp(1rem,2vh,3rem);
+
+    min-height: clamp(250px, 30vh, 400px);
+    border-radius: 1.5rem;
+    padding: clamp(1rem,5%,2rem);
+
+    background-color: #93C7EE;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+@media (min-width: 1024px) {
+    #fill-form {
+        gap: clamp(1rem,5vh,4rem);
+        min-height: clamp(300px, 40vh, 600px);
+        border-radius: 2rem;
+    }
+}
+
+/*Email*/
+#email-field {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: clamp(0.5rem,1vw,2rem);
+}
+
+#email-field input {
+    flex: 1;    /*Que ocupe todo el ancho del cuadro que queda*/
+    height: 2rem;
+    margin: 0;
+    min-width: 5rem;
+
+    padding: 0.5rem;
+    border-radius: 0.5rem;
+    border: none;
+    outline: none;
+    background-color: #FFFFFF;
+}
+
+@media (min-width: 1024px) {
+    #email-field input {
+        flex: 0.8;
+    }
+}
+
+#email-field label {
+    flex: 0 0 30%;
+    color: #FFFFFF;
+    margin-left:1rem;
+    font-size: clamp(1rem, 4vw, 1.5rem);
+}
+
+/*Area de texto*/
+#fill-form textarea {
+    flex: 1;    /*Que ocupe todo el ancho del cuadro que queda*/
+    resize: none;   /*Tamño fijo, scroll*/
+
+    border-radius: 1rem;
+    padding:0.7rem;
+    border: none;
+    outline: none;
+
+    font-family: inter;
+    background-color: #FFFFFF;
+}
+
+/*Parte de checks*/
+.checks-form {
+    display: flex;
+    flex-direction: column;
+    gap:1rem;
+
+    font-family: inter;
+    font-size: clamp(0.7rem, 3vw, 1rem);
+}
+
+.check-item {
+    display: flex;
+    justify-content: flex-start;
+    gap: clamp(0.7rem, 3vw, 1rem);
+}
+
+.checks-form label{
+    font-family: inter;
+}
+
+#opcional-text {
+    color: #6892D6;
+}
+
+/*Boton enviar*/
+button {
+    margin-right: 5%;
+    margin-left: auto;
+
+    border-radius: 1.5rem;
+    padding: 0.3rem 1.5rem;
+    padding-bottom: 0.6rem;
+    border: none;
+    outline: none;
+
+    font-family: etna; 
+    font-size: 1rem;
+    text-align: center;
+    color: white;
+
+    background-color: #6BACED;
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+@media (min-width: 1024px) {
+    button {
+        padding: 0.5rem 1.7rem;
+        padding-bottom: 0.8rem;
+        font-size: 1.2rem;
+    }
+}
+
+button:hover {
+    opacity: 0.7;
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+/*Nuestro correo*/
+#our-mail {
+    margin: 0 auto;
+
+    text-align: center;
+    font-size: clamp(1.1rem, 2vw, 2rem);
+    color: #6892D6;
+}
+
+
+
+
+
+

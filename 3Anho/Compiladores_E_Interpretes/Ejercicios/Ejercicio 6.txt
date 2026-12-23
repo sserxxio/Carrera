@@ -1,0 +1,21 @@
+<sentencia> ::= if <expresion> then <sentencia> <else>|<expresion>
+<else> ::= else <sentencia>|ε
+<expresion> ::= expresion
+
+Es una gramática ambigua ya la expresión:
+
+if E then if E then E else E
+
+tiene dos arboles de derivación distintos
+
+<sentencia>
+⇒ if E then <sentencia> <else>
+⇒ if E then (if E then <sentencia> <else>) <else>
+⇒ if E then (if E then E else E) ε
+⇒ if E then if E then E else E
+
+<sentencia>
+⇒ if E then <sentencia> <else>
+⇒ if E then (if E then <sentencia> <else>) <else>
+⇒ if E then (if E then E ε) else E
+⇒ if E then if E then E else E

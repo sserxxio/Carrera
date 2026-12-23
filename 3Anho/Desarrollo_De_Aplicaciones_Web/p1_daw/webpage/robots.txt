@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://celtaiga.netlify.app/sitemap.xml

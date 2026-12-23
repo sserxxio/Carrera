@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Las últimas noticias sobre nuestros juegos">
+    <meta name="author" content="Celtaiga">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#54bfea">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Noticias y Blogs | Celtaiga">
+    <meta property="og:description" content="Las últimas noticias sobre nuestros juegos">
+    <meta property="og:image" content="https://www.celtaiga.com/social/logo.png">
+    <meta property="og:url" content="https://www.celtaiga.com/news-blogs/news-blogs.html">
+
+    <title>Noticias y Blogs | Celtaiga</title>
+    <link rel="icon" href="../social/logo_small.png" type="image/png">
+    <link rel="stylesheet" href="../css/achievements.css">
+    <link rel="stylesheet" href="../css/news-blogs.css">
+	<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+	<script src="../js/achievements.js" defer></script>
+	<script src="../js/news-blogs.js" defer></script>
+</head>
+
+<body>
+	<nav class="navbar">
+
+        <!-- Izquierda: Logo -->
+        <div class="nav-logo">
+            <a href="../index.html"><img src="../social/logo.svg" alt="Logo"></a>
+        </div>
+
+        <!-- Centro: Links -->
+        <div class="nav-links">
+            <a href="../games/games.html">juegos</a>
+            <a href="../news-blogs/news-blogs.html">blog</a>
+            <a href="../team/team.html">equipo</a>
+        </div>
+
+        <!-- Derecha: Redes sociales -->
+        <div class="nav-social">
+            <a href="https://tiktok.com"><img src="../social/tiktok.svg" alt="TikTok"></a>
+            <a href="https://www.youtube.com/"><img src="../social/youtube.svg" alt="Youtube"></a>
+            <a href="https://www.instagram.com"><img src="../social/instagram.svg" alt="Instagram"></a>
+        </div>
+    </nav>
+
+	<header class="featured">
+		<h1 class="np-featured">NOTICIA DEL DÍA</h1>
+		<div class="np-content">
+			<h1 class="np-title">Nuevo DLC Party Jam Jam Jam</h1>
+			<p>Ya está disponible el nuevo contenido descargable para Party Jam, Party Jam Jam Jam en todas las...</p>
+			<a href="news-blogs_entries/2026-03-04-party-jam-jam-jam.html" class="read-more">Leer más ></a>
+		</div>
+	</header>
+
+	<!-- POPUP NEWSLETTER -->
+	<input type="checkbox" id="popup-visible" checked class="popup-control">
+	<div class="newsletter-popup">
+		<label for="popup-visible" class="close-popup">×</label>
+		<div class="popup-container">
+			<img src="news-blogs_media/image2.png" alt="Newsletter" class="popup-image">
+			<div class="popup-form-wrapper">
+				<h2 class="popup-title">NEWSLETTER</h2>
+				<p class="popup-subtitle">Suscríbete a nuestra newsletter para no perderte ninguna de las novedades de Celtaiga</p>
+				
+				<form class="popup-form">
+					<div class="form-row">
+						<label for="newsletter-email" class="form-label">correo electrónico:</label>
+						<input type="email" id="newsletter-email" class="form-input" required>
+					</div>
+					
+					<div class="form-row">
+						<label for="newsletter-name" class="form-label">nombre (opcional):</label>
+						<input type="text" id="newsletter-name" class="form-input">
+					</div>
+					
+					<div class="checkbox-container">
+						<input type="checkbox" id="newsletter-accept" class="form-checkbox">
+						<label for="newsletter-accept" class="checkbox-label">Quiero recibir correos con novedades, lanzamientos y noticias de Celtaiga.</label>
+					</div>
+					
+					<label for="popup-visible" class="subscribe-btn" id="subscribe-btn">Suscribirse</label>
+				</form>
+			</div>
+		</div>
+	</div>
+
+	<main>
+		<!-- RADIO BUTTONS PARA FILTRO (ocultos) -->
+		<input type="radio" name="filter" id="filter-all" value="all" checked class="filter-radio">
+		<input type="radio" name="filter" id="filter-news" value="news" class="filter-radio">
+		<input type="radio" name="filter" id="filter-blog" value="blog" class="filter-radio">
+		
+		<!-- FILTRO -->
+		<div class="filter-labels">
+			<label for="filter-all">TODO</label>
+			<span class="separator">/</span>
+			<label for="filter-news">NOTICIAS</label>
+			<span class="separator">/</span>
+			<label for="filter-blog">BLOG</label>
+		</div>
+
+		<!-- BUSCADOR -->
+		<div class="search-section">
+			<input type="text" id="search-input">
+			<button type="button" aria-label="Buscar">
+				<svg viewBox="0 0 15 15" xmlns="http://www.w3.org/2000/svg">
+					<path fill-rule="evenodd" clip-rule="evenodd" d="M10 6.5C10 8.433 8.433 10 6.5 10C4.567 10 3 8.433 3 6.5C3 4.567 4.567 3 6.5 3C8.433 3 10 4.567 10 6.5ZM9.30884 10.0159C8.53901 10.6318 7.56251 11 6.5 11C4.01472 11 2 8.98528 2 6.5C2 4.01472 4.01472 2 6.5 2C8.98528 2 11 4.01472 11 6.5C11 7.56251 10.6318 8.53901 10.0159 9.30884L12.8536 12.1464C13.0488 12.3417 13.0488 12.6583 12.8536 12.8536C12.6583 13.0488 12.3417 13.0488 12.1464 12.8536L9.30884 10.0159Z" />
+				</svg>
+			</button>
+		</div>
+
+		<!-- LISTA DE NOTICIAS -->
+		<div class="news-list">
+			
+		</div>
+	</main>
+	
+	<footer>    
+        <div class="colI">
+            <a href="../faq/faq.html" class="big">FAQ</a>
+            <a href="../pp/pp.html">Política de Privacidad</a>
+        </div>
+        <a href="../contact/contact.html" class="middle">CONTACTO</a>
+        <div class="colD">
+            <div>
+                <a href="https://tiktok.com"><img src="../social/tiktok.svg" alt="TikTok"></a>
+                <a href="https://www.youtube.com/"><img src="../social/youtube.svg" alt="Youtube"></a>
+                <a href="https://www.instagram.com"><img src="../social/instagram.svg" alt="Instagram"></a>
+            </div>
+            <a href="../copyright/copyright.html">&copy Celtaiga S.L. 2026</a>
+        </div>
+    </footer>
+
+	<button id="scroll-top-btn" class="scroll-top-btn" type="button" aria-label="Subir arriba">↑</button>
+	
+</body>
+</html>

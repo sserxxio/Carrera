@@ -1,0 +1,769 @@
+/* ESTILO GLOBAL */
+
+@import url("styles.css");
+
+/* FUENTES */
+
+@font-face {
+    font-family: etna;
+    src: url(fonts/etna-free-font.otf);
+}
+@font-face {
+    font-family: inter;
+    src: url(fonts/Inter-VariableFont.ttf);
+}
+
+/* BODY */
+
+html {
+  font-family: etna;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(232, 242, 245);
+    font-family: etna, sans-serif;
+    font-size: 1.375rem;
+    overflow-x: hidden;
+}
+
+/* POPUP NEWSLETTER */
+
+form {
+    width: 100%;
+    margin-left: 15%;
+}
+
+.popup-control {
+    display: none;
+}
+
+.newsletter-popup {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background-color: #654DB3;
+    box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+    z-index: 4000;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    animation: slideUp 0.8s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.popup-control:not(:checked) ~ .newsletter-popup {
+    transform: translateY(100%);
+    opacity: 0;
+    pointer-events: none;
+}
+
+.close-popup {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 2rem;
+    color: white;
+    cursor: pointer;
+    z-index: 4001;
+    line-height: 1;
+    transition: opacity 0.3s;
+}
+
+.close-popup:hover {
+    opacity: 0.7;
+}
+
+.popup-container {
+    display: flex;
+    align-items: stretch;
+    min-height: 250px;
+}
+
+.popup-image {
+    width: 25%;
+    min-height: 100%;
+    object-fit: cover;
+    flex-shrink: 0;
+    display: block;
+}
+
+.popup-form-wrapper {
+    flex: 1;
+    padding: 3rem 2rem 2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    max-width: calc(100% - 250px);
+    box-sizing: border-box;
+}
+
+.popup-title {
+    font-family: etna;
+    font-size: 2.8rem;
+    color: white;
+    text-align: center;
+    margin: 0 0 0.5rem 0;
+}
+
+.popup-subtitle {
+    font-family: etna;
+    font-size: 1.2rem;
+    color: rgba(255, 255, 255, 0.8);
+    text-align: center;
+    margin: 0 0 1.5rem 0;
+}
+
+.popup-form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.form-label {
+    font-family: etna;
+    font-size: 1.2rem;
+    color: white;
+    white-space: nowrap;
+    flex-shrink: 0;
+    min-width: 150px;
+}
+
+.form-input {
+    flex: 0.5;
+    padding: 0.6rem 0.8rem;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-radius: 4px;
+    background: transparent;
+    color: black;
+    font-family: etna;
+    font-size: 1rem;
+    line-height: 1.2;
+    height: 2.5rem;
+    outline: none;
+    transition: border-color 0.3s;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    box-sizing: border-box;
+    height: 2.5rem;
+}
+
+.form-input[type="email"],
+.form-input[type="text"] {
+    padding: 0.6rem 0.8rem;
+    font-size: 1rem;
+    line-height: 1.2;
+    height: 2.5rem;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    border-bottom: 2px solid rgba(255, 255, 255, 0.5);
+    vertical-align: middle;
+}
+
+.form-input:focus {
+    border-color: rgba(255, 255, 255, 0.9);
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.form-input:valid {
+    background: rgba(255, 255, 255, 0.9);
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+.form-checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.checkbox-label {
+    font-family: inter;
+    font-size: 0.75rem;
+    color: white;
+    cursor: pointer;
+}
+
+.subscribe-btn {
+    align-self: flex-end;
+    padding: 0.6rem 1.5rem;
+    background-color: #54BFEA;
+    color: white;
+    font-family: etna;
+    font-size: 1rem;
+    border: none;
+    border-radius: 1.5rem;
+    cursor: pointer;
+    margin-top: 1rem;
+    margin-right: 10rem;
+    transition: opacity 0.3s, background-color 0.3s;
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.subscribe-btn:hover {
+    background-color: #3da8d8;
+}
+
+/* Habilitar botón cuando email es válido y checkbox está marcado (para mi tiene sentido) */
+.popup-form:has(#newsletter-email:valid):has(#newsletter-accept:checked) .subscribe-btn {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+/* Fallback para navegadores sin :has() (si no tiene el botón siempre se puede pulsar) */
+@supports not (selector(:has(*))) {
+    .subscribe-btn {
+        opacity: 1;
+        pointer-events: auto;
+    }
+}
+
+/*HEADER*/
+
+header.featured {
+    position: relative;
+    width: min(1100px, 90%);
+    height: 35vw;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: max(100px, 5.5%);
+    margin-bottom: 3%;
+    border-radius: 4vw;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 2vw 5% 2vw 5%;
+}
+
+header.featured::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url("../news-blogs/news-blogs_media/image2.png");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.7;
+    z-index: 0;
+}
+
+header.featured h1.np-featured {
+    position: relative;
+    z-index: 1;
+    color: white;
+    font-size: 4vw;
+    text-align: center;
+    margin: 0;
+}
+
+header.featured .np-content {
+    position: relative;
+    z-index: 1;
+    margin-left: 30%;
+    width: min(100%, 50rem);
+    text-align: left;
+}
+
+header.featured .np-content h1.np-title {
+    color: white;
+    font-size: 4vw;
+    margin: 0 0 0.5vw 0;
+}
+
+header.featured .np-content p {
+    color: white;
+    font-size: 2vw;
+    margin: 0 0 1.5vw 0;
+}
+
+header.featured .np-content .read-more {
+    position: relative;
+    color: white;
+    opacity: 0.6;
+    font-size: 2vw;
+    text-decoration: none;
+    float: right;
+    transition: opacity 0.3s;
+}
+
+header.featured .np-content .read-more::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.1rem;
+    width: 0;
+    height: 2px;
+    background-color: #ffffff;
+    transition: width 0.3s ease;
+}
+
+header.featured .np-content .read-more:hover {
+    opacity: 1;
+}
+
+header.featured .np-content .read-more:hover::after {
+    width: 100%;
+}
+
+@media (max-width: 1100px) {
+    header.featured {
+        width: 90%;
+        height: auto;
+        padding: 1.5rem 4%;
+    }
+
+    header.featured .np-content {
+        text-align: left;
+        margin-left: 0;
+    }
+
+    header.featured h1.np-featured {
+        font-size: clamp(1.6rem, 4vw, 2.5rem);
+    }
+
+    header.featured .np-content h1.np-title {
+        font-size: clamp(1.4rem, 3.6vw, 2.3rem);
+    }
+
+    header.featured .np-content p,
+    header.featured .np-content .read-more {
+        font-size: clamp(0.95rem, 2.5vw, 1.3rem);
+    }
+
+    header.featured .np-content .read-more {
+        float: none;
+    }
+}
+
+@media (max-width: 768px) {
+    header.featured {
+        width: 84%;
+        margin-top: 6.5rem;
+        margin-left: 5%;
+        margin-right: 8%;
+        padding: 1.25rem 4%;
+    }
+
+    header.featured h1.np-featured {
+        margin-top: 0;
+    }
+
+    header.featured .np-content h1.np-title,
+    header.featured .np-content p {
+        margin-bottom: 0.5rem;
+    }
+}
+
+/* MAIN */
+
+main {
+    width: min(1100px, 100%);
+    margin: 0 auto;
+    padding: 0 5%;
+    box-sizing: border-box;
+}
+
+/* FILTRO */
+
+main .filter-radio {
+    display: none;
+}
+
+.filter-labels {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1rem;
+    font-size: clamp(1.5rem, 2.2vw, 2rem);
+    font-family: etna;
+    margin: 0 0 2rem;
+}
+
+.filter-labels label {
+    cursor: pointer;
+    color: #85D8CB;
+    transition: color 0.3s;
+    font-weight: bold;
+}
+
+.filter-labels .separator {
+    color: #54BFEA;
+    font-weight: bold;
+}
+
+/* Filtro seleccionado: azul oscuro, resto: verde claro */
+#filter-all:checked ~ .filter-labels label[for="filter-all"],
+#filter-news:checked ~ .filter-labels label[for="filter-news"],
+#filter-blog:checked ~ .filter-labels label[for="filter-blog"] {
+    color: #6892D6;
+}
+
+/* BUSCADOR */
+
+.search-section {
+    display: flex;
+    align-items: left;
+    justify-content: flex-start;
+    gap: 1rem;
+    margin: 2rem 0 3rem;
+}
+
+.search-section input[type="text"] {
+    width: 50%;
+    padding: 0.5rem 1rem;
+    font-size: 1rem;
+    font-family: inter;
+    color: #00d4ff;
+    border: none;
+    border-bottom: 3px solid #54BFEA;
+    background: transparent;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.search-section input[type="text"]:focus {
+    border-bottom-color: #00d7cf;
+}
+
+.search-section button {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    vertical-align: middle;
+    height: 4em;
+    width: 4em;
+    transition: transform 0.2s;
+}
+
+.search-section button svg {
+    fill: #00d4ff;
+    transition: fill 0.3s, transform 0.2s ease;
+}
+
+.search-section button:hover svg {
+    fill: #00d7cf;
+    transform: scale(1.10);
+}
+
+/* LISTA DE NOTICIAS */
+
+.news-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin-bottom: 3rem;
+}
+
+/* Mostrar/ocultar según filtro */
+#filter-news:checked ~ .news-list .news-item.blog,
+#filter-blog:checked ~ .news-list .news-item.news {
+    opacity: 0;
+    max-height: 0;
+    margin-bottom: 0;
+    transform: translateX(-100%);
+    pointer-events: none;
+}
+
+/* CARD DE NOTICIA */
+
+.news-item {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    background: transparent;
+    padding: 0;
+    border-radius: 0;
+    box-shadow: none;
+    transition: opacity 0.5s ease, transform 0.5s ease, margin 0.5s ease, max-height 0.5s ease;
+    opacity: 1;
+    max-height: 500px;
+    overflow: hidden;
+    margin-bottom: 2rem;
+    transform: translateX(0);
+    transform-origin: top;
+}
+
+.news-item:hover {
+    transform: none;
+    box-shadow: none;
+}
+
+.news-item img {
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+    flex-shrink: 0;
+}
+
+.news-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    flex: 1;
+}
+
+.news-header {
+    display: flex;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+.news-title {
+    font-size: 1.8rem;
+    margin: 0;
+    flex: 1;
+    font-family: etna;
+    text-transform: none;
+}
+
+.news-title a {
+    color: #10002B;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+/* Hover según tipo de entrada */
+.news-item.news .news-title a:hover {
+    color: #54BFEA;
+}
+
+.news-item.blog .news-title a:hover {
+    color: #436BC9;
+}
+
+.news-tag {
+    display: inline-block;
+    padding: 0.4rem 1.2rem;
+    border-radius: 1.5rem;
+    font-size: 1rem;
+    font-weight: bold;
+    white-space: nowrap;
+    color: white;
+}
+
+.news-tag-news {
+    background-color: #54BFEA;
+}
+
+.news-tag-blog {
+    background-color: #436BC9;
+}
+
+.news-date {
+    font-size: 1.4rem;
+    color: #10002B;
+    text-decoration: underline;
+    font-family: etna;
+}
+
+.news-excerpt {
+    font-size: 1.2rem;
+    font-family: etna;
+    color: rgba(16, 0, 43, 0.6);
+    margin: 0;
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* BOTON SUBIR */
+
+.scroll-top-btn {
+    position: fixed;
+    right: clamp(1rem, 2.2vw, 1.8rem);
+    bottom: 18px;
+    width: 3.15rem;
+    height: 3.15rem;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    border-radius: 50%;
+    border: none;
+    background-color: #54bfea;
+    color: #ffffff;
+    font-family: etna;
+    font-size: 1.6rem;
+    line-height: 1;
+    letter-spacing: 0;
+    cursor: pointer;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.28);
+    z-index: 3000;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+}
+
+.scroll-top-btn.visible {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+@media (max-width: 1024px) {
+    .popup-image {
+        display: none;
+    }
+
+    .popup-form-wrapper {
+        max-width: 100%;
+    }
+
+    .popup-form {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .subscribe-btn {
+        margin-right: 0;
+    }
+
+    .news-item {
+        gap: 1rem;
+    }
+
+    .news-header {
+        flex-wrap: wrap;
+        align-items: center;
+    }
+
+    .news-tag {
+        flex-shrink: 0;
+    }
+}
+
+@media (max-width: 768px) {
+    .newsletter-popup {
+        max-height: 80vh;
+        overflow-y: auto;
+    }
+
+    .popup-container {
+        min-height: auto;
+    }
+
+    .popup-image {
+        display: none;
+    }
+
+    .popup-form-wrapper {
+        max-width: 100%;
+        padding: 2.5rem 1rem 1rem;
+    }
+
+    .popup-form {
+        margin-left: 0;
+        width: 100%;
+        min-height: 100%;
+    }
+
+    .form-row {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.4rem;
+    }
+
+    .form-label {
+        min-width: 0;
+        white-space: normal;
+    }
+
+    .form-input {
+        width: 100%;
+        flex: 1;
+    }
+
+    .checkbox-container {
+        align-items: flex-start;
+    }
+
+    .subscribe-btn {
+        margin-right: 0;
+        margin-top: 0.8rem;
+        align-self: flex-end;
+    }
+
+    .filter-labels {
+        margin-top: 2rem;
+        gap: 0.6rem;
+        font-size: clamp(1.7rem, 4.2vw, 1.4rem);
+        flex-wrap: wrap;
+    }
+
+    .filter-labels label {
+        font-size: 1em;
+    }
+
+    .filter-labels .separator {
+        font-size: 1em;
+    }
+
+    .search-section {
+        flex-wrap: nowrap;
+        gap: 0.6rem;
+        margin: 1.5rem 0 2rem;
+    }
+
+    .search-section input[type="text"] {
+        flex: 1;
+        min-width: 0;
+        font-size: 0.95rem;
+        padding: 0.5rem 0.8rem;
+    }
+
+    .search-section button {
+        height: 2.2rem;
+        width: 2.2rem;
+        flex-shrink: 0;
+    }
+
+    .news-item {
+        align-items: flex-start;
+    }
+
+    .news-item img {
+        display: none;
+    }
+
+    .news-title {
+        min-width: 0;
+        font-size: 1.5rem;
+    }
+
+    .news-tag {
+        font-size: 0.9rem;
+        padding: 0.35rem 0.9rem;
+    }
+}

@@ -1,0 +1,300 @@
+/* SISTEMA DE LOGROS - Estilos */
+
+/* Contenedor de notificaciones */
+.achievements-container {
+  position: fixed;
+  top: 80px;
+  right: 20px;
+  z-index: 4000;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  pointer-events: none;
+  max-width: min(350px, 90vw);
+}
+
+/* Notificación individual de logro */
+.achievement-notification {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: linear-gradient(135deg, #54bfea 0%, #45a8d1 100%);
+  border-radius: 12px;
+  padding: 12px 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  pointer-events: auto;
+  cursor: default;
+  
+  /* Animación de entrada */
+  animation: slideInAchievement 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  animation-fill-mode: forwards;
+  
+  /* Por defecto invisible */
+  transform: translateX(400px);
+  opacity: 0;
+  
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Estado visible */
+.achievement-notification.show {
+  animation: slideInAchievementShow 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+}
+
+/* Animación slide in visible */
+@keyframes slideInAchievementShow {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Animación slide in inicial */
+@keyframes slideInAchievement {
+  from {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Animación slide out al remover */
+.achievement-notification:not(.show) {
+  animation: slideOutAchievement 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+@keyframes slideOutAchievement {
+  from {
+    transform: translateX(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateX(400px);
+    opacity: 0;
+  }
+}
+
+/* Icono del logro */
+.achievement-icon {
+  font-size: 2rem;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+}
+
+/* Contenedor de contenido de texto */
+.achievement-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex-grow: 1;
+  min-width: 0;
+}
+
+/* Label "nuevo logro" */
+.achievement-label {
+  font-family: inter, sans-serif;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: #10002b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Nombre del logro */
+.achievement-name {
+  font-family: etna, sans-serif;
+  font-size: 1rem;
+  color: #10002b;
+  text-decoration: underline;
+  opacity: 0.75;
+  word-break: break-word;
+}
+
+/* Variante legendaria */
+.achievement-notification--legendary {
+  background: linear-gradient(135deg, #111111 0%, #1c1c1c 100%);
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.45);
+}
+
+.achievement-notification--legendary .achievement-label {
+  color: #f0f0f0;
+}
+
+.achievement-notification--legendary .achievement-icon {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.achievement-name-rainbow {
+  color: #ffffff;
+  opacity: 1;
+  text-decoration: none;
+  background: linear-gradient(90deg, #ff4d4d, #ffb84d, #ffe44d, #52d66a, #4db8ff, #b84dff, #ff4d99);
+  background-size: 300% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rainbowShift 1.8s linear infinite;
+}
+
+@keyframes rainbowShift {
+  from {
+    background-position: 0% 50%;
+  }
+  to {
+    background-position: 100% 50%;
+  }
+}
+
+/* Confeti lateral */
+.side-confetti {
+  position: fixed;
+  width: 16px;
+  height: 24px;
+  border-radius: 3px;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 5000;
+  transform: translate3d(0, 0, 0) rotate(0deg);
+  animation-name: confettiBurst;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  animation-fill-mode: forwards;
+}
+
+.side-confetti--left {
+  left: -18px;
+}
+
+.side-confetti--right {
+  right: -18px;
+}
+
+@keyframes confettiBurst {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) rotate(0deg);
+  }
+  10% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--travel-x), var(--travel-y), 0) rotate(720deg);
+  }
+}
+
+/* Hadouken */
+.hadouken-flash {
+  position: fixed;
+  top: -10vh;
+  left: -45vw;
+  width: 90vw;
+  height: 120vh;
+  background:
+    linear-gradient(90deg, rgba(84, 191, 234, 0) 0%, rgba(84, 191, 234, 0.75) 42%, rgba(133, 216, 203, 0.9) 52%, rgba(104, 146, 214, 0.78) 64%, rgba(84, 191, 234, 0) 100%);
+  pointer-events: none;
+  z-index: 5200;
+  opacity: 0;
+  filter: blur(2px);
+  transform: translateX(0);
+  animation: hadoukenFlash 2.1s cubic-bezier(0.16, 0.8, 0.2, 1) forwards;
+}
+
+@keyframes hadoukenFlash {
+  0% {
+    opacity: 0;
+    transform: translateX(0);
+  }
+  10% {
+    opacity: 1;
+  }
+  60% {
+    opacity: 0.85;
+    transform: translateX(115vw);
+  }
+  100% {
+    opacity: 0;
+    transform: translateX(160vw);
+  }
+}
+
+.hadouken-particle {
+  position: fixed;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 5210;
+  opacity: 0;
+  box-shadow: 0 0 8px rgba(84, 191, 234, 0.65);
+  animation-name: hadoukenParticleBurst;
+  animation-timing-function: cubic-bezier(0.15, 0.75, 0.2, 1);
+  animation-fill-mode: forwards;
+}
+
+@keyframes hadoukenParticleBurst {
+  0% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.6);
+  }
+  18% {
+    opacity: 1;
+  }
+  65% {
+    opacity: 0.8;
+    transform: translate3d(calc(var(--hadouken-x) * 0.75), var(--hadouken-wave-y), 0) scale(0.9);
+  }
+  100% {
+    opacity: 0;
+    transform: translate3d(var(--hadouken-x), var(--hadouken-y), 0) scale(0.75);
+  }
+}
+
+.hadouken-struck-content {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  user-select: none !important;
+}
+
+/* Responsividad para móviles */
+@media (max-width: 640px) {
+  .achievements-container {
+    top: 70px;
+    right: 10px;
+    left: 10px;
+    max-width: 100%;
+  }
+
+  .achievement-notification {
+    padding: 10px 12px;
+    gap: 10px;
+  }
+
+  .achievement-icon {
+    min-width: 40px;
+    height: 40px;
+    font-size: 1.5rem;
+  }
+
+  .achievement-label {
+    font-size: 0.65rem;
+  }
+
+  .achievement-name {
+    font-size: 0.9rem;
+  }
+}

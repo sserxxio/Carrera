@@ -1,0 +1,34 @@
+Compilador de D — Práctica 1, Compiladores e Intérpretes
+
+Compilado con: gcc 11.4.0
+Sistema: Ubuntu 22.04.5 LTS
+
+Uso
+---
+make: Compila el proyecto.
+make run: Compila (si hace falta) y ejecuta.
+make clean: Borra el ejecutable.
+make valgrind: Compila (si hace falta) y ejecuta con Valgrind para
+                detectar fugas de memoria y errores de gestión de memoria.
+
+
+
+Decisiones de diseño
+--------------------
+
+Sistema de entrada:
+- Si el lexema en construcción ocupa más de dos bloques, se produce un error al intentar
+  sobreescribir el bloque donde empieza (se perdería la referencia al puntero inicio).
+
+Tabla de símbolos:
+- Hashmap de tamaño fijo (127 buckets) con encadenamiento para colisiones.
+  Para regression.d hay un número bajo de colisiones y no hace falta redimensionar.
+- El value del hashmap es void* para mantener la implementación genérica, aunque en
+  este proyecto solo se almacenan enteros (los códigos de token).
+
+Analizador léxico:
+- El contador de líneas (lineaActual) se declara y se incrementa en el analizador léxico,
+  que es quien interpreta los '\n'. El sistema de entrada solo lo consulta (vía extern)
+  para incluir la línea en sus mensajes de error.
+
+
